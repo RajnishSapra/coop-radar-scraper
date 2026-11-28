@@ -8,7 +8,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, SQL, ML/AI, BI tools"
  },
  {
   "company": "Acumatica",
@@ -19,7 +21,9 @@
   "posted": "2026-11-12",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "C/C++, SQL, software practice"
  },
  {
   "company": "Aecom2",
@@ -30,7 +34,9 @@
   "posted": "2026-11-27",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python"
  },
  {
   "company": "Aecom2",
@@ -41,7 +47,9 @@
   "posted": "2026-11-26",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python"
  },
  {
   "company": "Aimco",
@@ -52,7 +60,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, SQL, ML/AI, cloud/DevOps, scripting/automation"
  },
  {
   "company": "Alstom",
@@ -63,7 +73,9 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Alstom",
@@ -74,7 +86,9 @@
   "posted": "2026-11-13",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Altera",
@@ -85,7 +99,9 @@
   "posted": "2026-11-24",
   "source": "Career sites",
   "origin": "Altera",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, embedded/firmware"
  },
  {
   "company": "Altera",
@@ -96,7 +112,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, embedded/firmware"
  },
  {
   "company": "Altera",
@@ -107,7 +125,9 @@
   "posted": "2026-11-09",
   "source": "Career sites",
   "origin": "Altera",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, chip verification"
  },
  {
   "company": "Altera",
@@ -118,7 +138,9 @@
   "posted": "2026-11-19",
   "source": "Career sites",
   "origin": "Altera",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, scripting/automation"
  },
  {
   "company": "Altera",
@@ -129,7 +151,9 @@
   "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, scripting/automation"
  },
  {
   "company": "Altera",
@@ -140,7 +164,9 @@
   "posted": "2026-10-23",
   "source": "Career sites",
   "origin": "Altera",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, physical design, chip verification"
  },
  {
   "company": "Amazon",
@@ -151,7 +177,9 @@
   "posted": "2026-09-30",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, Java, C/C++, ML/AI, scripting/automation"
  },
  {
   "company": "Amazon",
@@ -162,7 +190,9 @@
   "posted": "2026-08-05",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Amazon",
@@ -173,7 +203,9 @@
   "posted": "2026-11-10",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, other languages, ML/AI, data engineering, cloud/DevOps, Linux/OS, software practice"
  },
  {
   "company": "Amazon",
@@ -184,7 +216,9 @@
   "posted": "2026-10-27",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "ML/AI, cloud/DevOps"
  },
  {
   "company": "Amazon",
@@ -195,7 +229,9 @@
   "posted": "2026-09-11",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, JavaScript, ML frameworks, ML/AI, cloud/DevOps, software practice"
  },
  {
   "company": "Amazon",
@@ -206,7 +242,9 @@
   "posted": "2026-10-09",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "SQL"
  },
  {
   "company": "Amazon",
@@ -217,7 +255,9 @@
   "posted": "2026-11-10",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Amazon",
@@ -228,7 +268,9 @@
   "posted": "2025-12-03",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, other languages, ML/AI, cloud/DevOps, software practice, data science"
  },
  {
   "company": "Amazon",
@@ -239,7 +281,9 @@
   "posted": "2026-09-18",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, other languages, ML/AI, data engineering, cloud/DevOps, software practice, embedded/firmware, data science"
  },
  {
   "company": "Amazon",
@@ -250,7 +294,9 @@
   "posted": "2026-09-09",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, other languages, ML/AI, cloud/DevOps, software practice, data science"
  },
  {
   "company": "Amazon",
@@ -261,7 +307,9 @@
   "posted": "2026-11-12",
   "source": "Career sites",
   "origin": "Amazon",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, other languages, ML/AI, data engineering, cloud/DevOps, Linux/OS, software practice"
  },
  {
   "company": "Analogdevices",
@@ -272,7 +320,9 @@
   "posted": "2026-11-12",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: analog/mixed-signal, chip verification"
  },
  {
   "company": "Bank of Montreal",
@@ -283,7 +333,9 @@
   "posted": "2026-11-24",
   "source": "Career sites",
   "origin": "Bank of Montreal",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data science, BI tools"
  },
  {
   "company": "Bank of Montreal",
@@ -294,7 +346,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data science, BI tools"
  },
  {
   "company": "Bank of Montreal",
@@ -305,7 +359,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data science, BI tools"
  },
  {
   "company": "Bank of Montreal",
@@ -316,18 +372,9 @@
   "posted": "2026-11-04",
   "source": "Career sites",
   "origin": "Bank of Montreal",
-  "reopened": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Quantitative Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
-  "posted": "2026-11-06",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Bank of Montreal",
@@ -338,7 +385,9 @@
   "posted": "2026-11-10",
   "source": "Career sites",
   "origin": "Bank of Montreal",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Boson AI",
@@ -349,7 +398,9 @@
   "posted": "2026-10-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, C/C++, JavaScript, ML frameworks, ML/AI, data engineering, scripting/automation"
  },
  {
   "company": "Brave",
@@ -360,7 +411,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, C/C++, JavaScript, software practice"
  },
  {
   "company": "Brave",
@@ -371,7 +424,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, JavaScript, other languages, Linux/OS"
  },
  {
   "company": "CAE",
@@ -382,7 +437,9 @@
   "posted": "2026-11-26",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "CAE",
@@ -393,7 +450,22 @@
   "posted": "2026-11-26",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, data science, BI tools"
+ },
+ {
+  "company": "CAE",
+  "title": "C-GSS-157 Business Intelligence and Applied AI Intern - Sustainable Procurement",
+  "location": "Montreal - 8585 Cote-De-Liesse, QC, Canada",
+  "term_raw": "6 months",
+  "url": "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
+  "posted": "2026-11-26",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, data science, BI tools"
  },
  {
   "company": "CAE",
@@ -404,7 +476,9 @@
   "posted": "2026-11-26",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "CAE",
@@ -415,7 +489,9 @@
   "posted": "2026-10-06",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, ML frameworks, ML/AI, software practice"
  },
  {
   "company": "CAE",
@@ -426,7 +502,9 @@
   "posted": "2026-10-06",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, C/C++, JavaScript, cloud/DevOps, software practice"
  },
  {
   "company": "CAE",
@@ -437,7 +515,9 @@
   "posted": "2026-10-28",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "CAE",
@@ -448,7 +528,9 @@
   "posted": "2026-10-06",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, Java, SQL, other languages, ML/AI, data engineering, cloud/DevOps, scripting/automation"
  },
  {
   "company": "CAE",
@@ -459,7 +541,9 @@
   "posted": "2026-10-19",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, cloud/DevOps, Linux/OS, security"
  },
  {
   "company": "CIBC",
@@ -470,7 +554,9 @@
   "posted": "2026-11-23",
   "source": "Career sites",
   "origin": "CIBC",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Canadiansolar",
@@ -481,7 +567,9 @@
   "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice"
  },
  {
   "company": "Canadiansolar",
@@ -492,7 +580,9 @@
   "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice"
  },
  {
   "company": "Career Page",
@@ -503,7 +593,9 @@
   "posted": "2026-11-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, SQL, JavaScript, software practice"
  },
  {
   "company": "Celestica",
@@ -514,18 +606,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
- },
- {
-  "company": "Celestica",
-  "title": "Student Intern, Analytics Centre of Excellence",
-  "location": "Toronto, ON, CA",
-  "term_raw": "May 2027, 16 months",
-  "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Analytics-Centre-of-Excellence-ON/1456506333/",
-  "posted": "2026-11-11",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, scripting/automation, quant/stats"
  },
  {
   "company": "Celestica",
@@ -536,7 +619,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, JavaScript, ML/AI, cloud/DevOps, software practice"
  },
  {
   "company": "Celestica",
@@ -547,7 +632,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, SQL, JavaScript, ML/AI, BI tools"
  },
  {
   "company": "Celestica",
@@ -558,7 +645,9 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, SQL, Salesforce dev, software practice"
  },
  {
   "company": "Charlesriverassociates",
@@ -569,7 +658,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, quant/stats"
  },
  {
   "company": "Ciena",
@@ -580,7 +671,9 @@
   "posted": "2026-11-11",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, data engineering, Linux/OS, software practice"
  },
  {
   "company": "Ciena",
@@ -591,7 +684,9 @@
   "posted": "2026-11-18",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": "Reposted Nov 18 (first posted Oct 30)"
+  "reopened": "Reposted Nov 18 (first posted Oct 30)",
+  "tech": "chip",
+  "tech_reason": "chip design: Verilog/VHDL, ASIC"
  },
  {
   "company": "Ciena",
@@ -602,7 +697,9 @@
   "posted": "2026-11-27",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Linux/OS, scripting/automation"
  },
  {
   "company": "Ciena",
@@ -613,7 +710,9 @@
   "posted": "2026-11-27",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Linux/OS, scripting/automation"
  },
  {
   "company": "Ciena",
@@ -624,7 +723,9 @@
   "posted": "2026-11-13",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: analog/mixed-signal, PCB, chip verification"
  },
  {
   "company": "Ciena",
@@ -635,7 +736,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: analog/mixed-signal, PCB"
  },
  {
   "company": "Ciena",
@@ -646,7 +749,9 @@
   "posted": "2026-10-08",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Ciena",
@@ -657,7 +762,9 @@
   "posted": "2026-11-11",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "scripting/automation"
  },
  {
   "company": "Ciena",
@@ -668,7 +775,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, SQL, data engineering, software practice"
  },
  {
   "company": "Ciena",
@@ -679,7 +788,9 @@
   "posted": "2026-11-13",
   "source": "Career sites",
   "origin": "Ciena",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, networking"
  },
  {
   "company": "Ciena",
@@ -690,7 +801,9 @@
   "posted": "2026-11-13",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, networking"
  },
  {
   "company": "City of Ontario",
@@ -701,7 +814,9 @@
   "posted": "2026-11-10",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, SQL, data science, BI tools"
  },
  {
   "company": "Clio",
@@ -712,7 +827,9 @@
   "posted": "2026-10-07",
   "source": "Career sites",
   "origin": "Clio",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, SQL, JavaScript, software practice"
  },
  {
   "company": "Cohere",
@@ -723,7 +840,9 @@
   "posted": "2026-05-13",
   "source": "Career sites",
   "origin": "Cohere",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, ML frameworks, ML/AI"
  },
  {
   "company": "Cohere",
@@ -734,7 +853,9 @@
   "posted": "2026-05-01",
   "source": "Career sites",
   "origin": "Cohere",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, quant/stats, data science"
  },
  {
   "company": "Desjardins",
@@ -745,7 +866,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "Desjardins",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Desjardins",
@@ -756,7 +879,9 @@
   "posted": "2026-09-01",
   "source": "Career sites",
   "origin": "Desjardins",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Desjardins",
@@ -767,7 +892,22 @@
   "posted": "2026-11-23",
   "source": "Career sites",
   "origin": "Desjardins",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Desjardins",
+  "title": "Student job, Agent, Office work and operations",
+  "location": "Lévis, Canada",
+  "term_raw": "12 months",
+  "url": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Lvis/Emploi-tudiant-ou-tudiante--Agent-ou-agente--Travail-de-bureau_R2614271-1",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Desjardins",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Electronic Arts",
@@ -778,7 +918,9 @@
   "posted": "",
   "source": "Career sites",
   "origin": "Electronic Arts",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML frameworks, ML/AI, data engineering, cloud/DevOps, data science"
  },
  {
   "company": "Electronic Arts",
@@ -789,7 +931,9 @@
   "posted": "",
   "source": "Career sites",
   "origin": "Electronic Arts",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "ML/AI"
  },
  {
   "company": "Electronic Arts",
@@ -800,7 +944,9 @@
   "posted": "",
   "source": "Career sites",
   "origin": "Electronic Arts",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Electronic Arts",
@@ -811,7 +957,9 @@
   "posted": "",
   "source": "Career sites",
   "origin": "Electronic Arts",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, SQL, software practice"
  },
  {
   "company": "Epic Games",
@@ -822,7 +970,9 @@
   "posted": "2026-08-07",
   "source": "Career sites",
   "origin": "Epic Games",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, C/C++, ML/AI, software practice"
  },
  {
   "company": "Fis",
@@ -833,7 +983,9 @@
   "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Gerdau",
@@ -844,7 +996,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Global Relay",
@@ -855,7 +1009,9 @@
   "posted": "2025-09-22",
   "source": "Career sites",
   "origin": "Global Relay",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, cloud/DevOps, software practice, data science"
  },
  {
   "company": "Grainger",
@@ -866,7 +1022,9 @@
   "posted": "2026-11-13",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "SQL, BI tools"
  },
  {
   "company": "Grainger",
@@ -877,7 +1035,9 @@
   "posted": "2026-11-13",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Hitachi",
@@ -888,7 +1048,22 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
+ },
+ {
+  "company": "Homedepot",
+  "title": "Intern, Full Stack Software Developer",
+  "location": "CANADA STORE SUPPORT CENTER - 7000, …",
+  "term_raw": "",
+  "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--Full-Stack-Software-Developer_Req195012",
+  "posted": "2026-11-27",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Java, SQL, JavaScript, cloud/DevOps, Linux/OS, software practice"
  },
  {
   "company": "Huawei Technologies Canada",
@@ -899,7 +1074,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, ML/AI, software practice"
  },
  {
   "company": "Huawei Technologies Canada",
@@ -910,7 +1087,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML frameworks, ML/AI, software practice"
  },
  {
   "company": "IBM",
@@ -921,7 +1100,9 @@
   "posted": "2026-11-17",
   "source": "Career sites",
   "origin": "IBM",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "IBM",
@@ -932,7 +1113,9 @@
   "posted": "2026-11-02",
   "source": "Career sites",
   "origin": "IBM",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "IBM",
@@ -943,7 +1126,9 @@
   "posted": "2026-10-30",
   "source": "Career sites",
   "origin": "IBM",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Intact",
@@ -954,7 +1139,9 @@
   "posted": "2026-11-23",
   "source": "Career sites",
   "origin": "Intact",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Intel",
@@ -965,18 +1152,9 @@
   "posted": "2026-10-22",
   "source": "Career sites",
   "origin": "Intel",
-  "reopened": ""
- },
- {
-  "company": "Intel",
-  "title": "Graphics Hardware Validation Undergraduate Engineering Intern",
-  "location": "Canada, Toronto",
-  "term_raw": "",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535",
-  "posted": "2026-11-23",
-  "source": "Career sites",
-  "origin": "Intel",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, C/C++, ML frameworks, ML/AI, software practice"
  },
  {
   "company": "Intel",
@@ -987,7 +1165,9 @@
   "posted": "2026-11-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Kinaxis",
@@ -998,7 +1178,9 @@
   "posted": "2026-11-20",
   "source": "Career sites",
   "origin": "Kinaxis",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, SQL, ML/AI, cloud/DevOps, Linux/OS, software practice, data science"
  },
  {
   "company": "Kinaxis",
@@ -1009,7 +1191,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Lincolnelectric",
@@ -1020,18 +1204,22 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, JavaScript, cloud/DevOps, software practice"
  },
  {
   "company": "Lumentum",
   "title": "AI Engineer - Co-op/Intern",
   "location": "Canada - Ottawa (Bill Leathem)",
-  "term_raw": "January 2027, 12 months",
+  "term_raw": "",
   "url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/Canada---Ottawa-Bill-Leathem/AI-Engineer---Co-op-Intern_20261778",
   "posted": "2026-11-16",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Magnet Forensics",
@@ -1042,7 +1230,9 @@
   "posted": "2026-11-10",
   "source": "Career sites",
   "origin": "Magnet Forensics",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML/AI, data engineering, security, scripting/automation, data science, networking"
  },
  {
   "company": "Magnet Forensics",
@@ -1053,18 +1243,9 @@
   "posted": "2026-09-18",
   "source": "Career sites",
   "origin": "Magnet Forensics",
-  "reopened": ""
- },
- {
-  "company": "Manulife Financial",
-  "title": "Summer Intern 2027 - Canadian Operations Management (8 Months)",
-  "location": "Toronto, Ontario",
-  "term_raw": "",
-  "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Canadian-Operations-Management--8-Months-_JR26100180",
-  "posted": "2026-11-22",
-  "source": "Career sites",
-  "origin": "Manulife Financial",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, data engineering, software practice"
  },
  {
   "company": "Manulife Financial",
@@ -1075,7 +1256,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "Manulife Financial",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Manulife Financial",
@@ -1086,7 +1269,9 @@
   "posted": "2026-11-24",
   "source": "Career sites",
   "origin": "Manulife Financial",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, security"
  },
  {
   "company": "Manulife Financial",
@@ -1097,7 +1282,9 @@
   "posted": "2026-11-17",
   "source": "Career sites",
   "origin": "Manulife Financial",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Manulife Financial",
@@ -1108,7 +1295,9 @@
   "posted": "2026-11-10",
   "source": "Career sites",
   "origin": "Manulife Financial",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python, SQL, quant/stats"
  },
  {
   "company": "Manulife Financial",
@@ -1119,7 +1308,9 @@
   "posted": "2026-11-10",
   "source": "Career sites",
   "origin": "Manulife Financial",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python, SQL, quant/stats"
  },
  {
   "company": "Marvell",
@@ -1130,18 +1321,9 @@
   "posted": "2026-11-13",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
- },
- {
-  "company": "Marvell",
-  "title": "Signal Integrity Intern, MS – 2027 Co-Op",
-  "location": "CA-ON - Toronto - TOR, Canada",
-  "term_raw": "",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/CA-ON---Toronto---TOR/Hardware-Validation-Intern--MS---2027-Co-Op_2603755",
-  "posted": "2026-09-28",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++"
  },
  {
   "company": "Marvell",
@@ -1152,7 +1334,9 @@
   "posted": "2026-11-16",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, C/C++, other languages, software practice, quant/stats"
  },
  {
   "company": "Method",
@@ -1163,7 +1347,9 @@
   "posted": "2026-11-21",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, JavaScript, ML/AI, software practice"
  },
  {
   "company": "Method",
@@ -1174,7 +1360,9 @@
   "posted": "2026-11-21",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, cloud/DevOps, software practice, data science"
  },
  {
   "company": "Microsoft",
@@ -1185,7 +1373,9 @@
   "posted": "2026-11-19",
   "source": "Career sites",
   "origin": "Microsoft",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML/AI"
  },
  {
   "company": "Microsoft",
@@ -1196,7 +1386,9 @@
   "posted": "2026-11-18",
   "source": "Career sites",
   "origin": "Microsoft",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML/AI"
  },
  {
   "company": "Microsoft",
@@ -1207,7 +1399,9 @@
   "posted": "2026-11-16",
   "source": "Career sites",
   "origin": "Microsoft",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, cloud/DevOps"
  },
  {
   "company": "Microsoft",
@@ -1218,7 +1412,9 @@
   "posted": "2026-10-14",
   "source": "Career sites",
   "origin": "Microsoft",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI"
  },
  {
   "company": "Microsoft",
@@ -1229,7 +1425,22 @@
   "posted": "2026-11-16",
   "source": "Career sites",
   "origin": "Microsoft",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, cloud/DevOps"
+ },
+ {
+  "company": "Morgan Stanley Campus",
+  "title": "2027 Programme CEGEP d'été en Technologie (Montréal) / 2027 Technology College Summer Internship (Montreal)",
+  "location": "Montreal",
+  "term_raw": "",
+  "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/20949-2027-Programme-CEGEP-d-%C3%A9t%C3%A9-en-Technologie-Montr%C3%A9al-2027-Technology-College-Summer-Internship-Montreal/en-GB",
+  "posted": "2026-11-27",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, other languages, ML/AI, data engineering, Linux/OS, software practice, security, scripting/automation"
  },
  {
   "company": "Motorola Solutions",
@@ -1240,7 +1451,9 @@
   "posted": "2026-11-19",
   "source": "Career sites",
   "origin": "Motorola Solutions",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Java, C/C++, Linux/OS, software practice, scripting/automation"
  },
  {
   "company": "NVIDIA",
@@ -1251,7 +1464,9 @@
   "posted": "2026-11-25",
   "source": "Career sites",
   "origin": "NVIDIA",
-  "reopened": "Reposted Nov 19 (first posted Oct 30)"
+  "reopened": "Reposted Nov 19 (first posted Oct 30)",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC, chip verification"
  },
  {
   "company": "NVIDIA",
@@ -1262,7 +1477,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC, chip verification"
  },
  {
   "company": "NVIDIA",
@@ -1273,7 +1490,9 @@
   "posted": "2026-11-25",
   "source": "Career sites",
   "origin": "NVIDIA",
-  "reopened": "Reposted Nov 19 (first posted Oct 30)"
+  "reopened": "Reposted Nov 19 (first posted Oct 30)",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, software practice"
  },
  {
   "company": "Nokia",
@@ -1284,7 +1503,9 @@
   "posted": "2026-10-15",
   "source": "Career sites",
   "origin": "Nokia",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, Linux/OS, software practice, scripting/automation, embedded/firmware"
  },
  {
   "company": "Nokia",
@@ -1295,7 +1516,9 @@
   "posted": "2026-11-27",
   "source": "Career sites",
   "origin": "Nokia",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML/AI, cloud/DevOps, software practice, scripting/automation, data science"
  },
  {
   "company": "Ontario Teachers' Pension Plan",
@@ -1306,7 +1529,9 @@
   "posted": "2026-11-25",
   "source": "Career sites",
   "origin": "Ontario Teachers' Pension Plan",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Opmobility",
@@ -1317,7 +1542,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python, software practice"
  },
  {
   "company": "Qualcomm",
@@ -1328,7 +1555,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, SQL, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1339,7 +1568,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, SQL, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1350,7 +1581,9 @@
   "posted": "2026-10-22",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, JavaScript, ML/AI, Linux/OS, software practice, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1361,7 +1594,9 @@
   "posted": "2026-11-17",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML/AI, Linux/OS"
  },
  {
   "company": "Qualcomm",
@@ -1372,7 +1607,9 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML/AI, Linux/OS"
  },
  {
   "company": "Qualcomm",
@@ -1383,7 +1620,9 @@
   "posted": "2026-10-22",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML/AI, Linux/OS, software practice, scripting/automation"
  },
  {
   "company": "Qualcomm",
@@ -1394,7 +1633,9 @@
   "posted": "2026-10-16",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML/AI, cloud/DevOps, Linux/OS, software practice, scripting/automation, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1405,7 +1646,9 @@
   "posted": "2026-10-28",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC"
  },
  {
   "company": "Qualcomm",
@@ -1416,7 +1659,9 @@
   "posted": "2026-10-22",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, ASIC, physical design"
  },
  {
   "company": "Qualcomm",
@@ -1427,7 +1672,9 @@
   "posted": "2026-10-30",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: Verilog/VHDL, ASIC, chip verification"
  },
  {
   "company": "Qualcomm",
@@ -1438,18 +1685,9 @@
   "posted": "2026-10-30",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
- },
- {
-  "company": "Qualcomm",
-  "title": "FY27 Intern - Deep Learning Research Internship - Canada (4 Months)",
-  "location": "Markham, Ontario, Canada",
-  "term_raw": "4 months",
-  "url": "https://careers.qualcomm.com/careers/job/446721913898",
-  "posted": "2026-11-02",
-  "source": "Career sites",
-  "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, Linux/OS, software practice, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1460,7 +1698,22 @@
   "posted": "2026-10-28",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "FY27 Intern - Deep Learning Research Internship - Canada (4 Months)",
+  "location": "Markham, Ontario, Canada",
+  "term_raw": "4 months",
+  "url": "https://careers.qualcomm.com/careers/job/446721913898",
+  "posted": "2026-11-02",
+  "source": "Career sites",
+  "origin": "Qualcomm",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI"
  },
  {
   "company": "Qualcomm",
@@ -1471,7 +1724,9 @@
   "posted": "2026-10-29",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, software practice"
  },
  {
   "company": "Qualcomm",
@@ -1482,7 +1737,9 @@
   "posted": "2026-11-06",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL"
  },
  {
   "company": "Qualcomm",
@@ -1493,7 +1750,9 @@
   "posted": "2026-11-04",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, chip verification"
  },
  {
   "company": "Qualcomm",
@@ -1504,7 +1763,9 @@
   "posted": "2026-11-09",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, cloud/DevOps, Linux/OS, software practice, scripting/automation, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1515,7 +1776,9 @@
   "posted": "2026-09-17",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, cloud/DevOps, Linux/OS, software practice, scripting/automation, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1526,7 +1789,9 @@
   "posted": "2026-11-18",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, scripting/automation"
  },
  {
   "company": "Qualcomm",
@@ -1537,7 +1802,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, scripting/automation"
  },
  {
   "company": "Qualcomm",
@@ -1548,7 +1815,9 @@
   "posted": "2026-10-30",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, software practice"
  },
  {
   "company": "Qualcomm",
@@ -1559,7 +1828,9 @@
   "posted": "2026-09-17",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML/AI, software practice"
  },
  {
   "company": "Qualcomm",
@@ -1570,7 +1841,9 @@
   "posted": "2026-09-17",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, cloud/DevOps, Linux/OS, software practice, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1581,7 +1854,9 @@
   "posted": "2026-09-23",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, cloud/DevOps, Linux/OS, scripting/automation, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1592,7 +1867,9 @@
   "posted": "2026-10-19",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: ASIC, physical design"
  },
  {
   "company": "Qualcomm",
@@ -1603,7 +1880,9 @@
   "posted": "2026-11-02",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC, physical design, chip verification"
  },
  {
   "company": "Qualcomm",
@@ -1614,7 +1893,9 @@
   "posted": "2026-11-06",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: Verilog/VHDL, analog/mixed-signal, chip verification"
  },
  {
   "company": "Qualcomm",
@@ -1625,7 +1906,9 @@
   "posted": "2026-10-30",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC"
  },
  {
   "company": "Qualcomm",
@@ -1636,7 +1919,9 @@
   "posted": "2026-11-06",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, other languages, embedded/firmware"
  },
  {
   "company": "Qualcomm",
@@ -1647,7 +1932,9 @@
   "posted": "2026-11-05",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, Linux/OS, software practice, scripting/automation, embedded/firmware"
  },
  {
   "company": "Roblox",
@@ -1658,7 +1945,9 @@
   "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, C/C++"
  },
  {
   "company": "Rocketlab",
@@ -1669,7 +1958,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1680,7 +1971,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, SQL, data engineering, software practice, scripting/automation, data science, BI tools"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1691,7 +1984,9 @@
   "posted": "2026-11-23",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1702,7 +1997,9 @@
   "posted": "2026-11-20",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1713,7 +2010,9 @@
   "posted": "2026-11-20",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1724,7 +2023,9 @@
   "posted": "2026-11-19",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1735,7 +2036,9 @@
   "posted": "2026-11-25",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1746,7 +2049,9 @@
   "posted": "2026-11-25",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1757,7 +2062,9 @@
   "posted": "2026-11-25",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1768,7 +2075,9 @@
   "posted": "2026-11-24",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1779,7 +2088,9 @@
   "posted": "2026-11-19",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1790,7 +2101,9 @@
   "posted": "2026-11-18",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": "Reposted Nov 18 (first posted Nov 4)"
+  "reopened": "Reposted Nov 18 (first posted Nov 4)",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1801,7 +2114,9 @@
   "posted": "2026-11-23",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1812,7 +2127,9 @@
   "posted": "2026-11-19",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1823,7 +2140,9 @@
   "posted": "2026-11-24",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1834,7 +2153,9 @@
   "posted": "2026-11-24",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1845,7 +2166,9 @@
   "posted": "2026-11-24",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1856,7 +2179,9 @@
   "posted": "2026-11-23",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1867,7 +2192,9 @@
   "posted": "2026-11-17",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1878,7 +2205,9 @@
   "posted": "2026-11-23",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1889,7 +2218,9 @@
   "posted": "2026-11-18",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1900,7 +2231,9 @@
   "posted": "2026-09-14",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Royal Bank of Canada",
@@ -1911,7 +2244,152 @@
   "posted": "2026-11-17",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Alberta",
+  "location": "LETHBRIDGE, Alberta, Canada; WOOD BUFFALO, Alberta, Canada; EDMONTON, Alberta, Canada; GRANDE PRAIRIE, Alberta, Canada; RED DEER, Alberta, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/CALGARY-MAIN-BRANCH-339-8-AVE-SWCALGARY/Summer-2027--Indigenous-Student-Internship--Alberta_R-0000193787",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Greater Toronto Region",
+  "location": "TORONTO, Ontario, Canada; RICHMOND HILL, Ontario, Canada; MISSISSAUGA, Ontario, Canada; EAST GWILLIMBURY, Ontario, Canada; MARKHAM, Ontario, Canada; AURORA, Ontario, Canada; BRAMPTON, Ontario, Canada; VAUGHAN, Ontario, Canada; NEWMARKET, Ontario, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--Indigenous-Student-Internship--Greater-Toronto-Region_R-0000193788",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Manitoba",
+  "location": "WINNIPEG, Manitoba, Canada; STEINBACH, Manitoba, Canada; BRANDON, Manitoba, Canada; DAUPHIN, Manitoba, Canada; THOMPSON, Manitoba, Canada; THE PAS, Manitoba, Canada; CHURCHILL, Manitoba, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/WINNIPEG-Manitoba-Canada/Summer-2027--Indigenous-Student-Internship--Manitoba_R-0000193784",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, New Brunswick",
+  "location": "MONCTON, New Brunswick, Canada; FREDERICTON, New Brunswick, Canada; DIEPPE, New Brunswick, Canada; MIRAMICHI, New Brunswick, Canada; BOUCTOUCHE, New Brunswick, Canada; QUISPAMSIS, New Brunswick, Canada; SACKVILLE, New Brunswick, Canada; SAINT JOHN, New Brunswick, Canada; OROMOCTO, New Brunswick, Canada; HARVEY, New Brunswick, Canada; EDMUNDSTON, New Brunswick, Canada; WOODSTOCK, New Brunswick, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONCTON-New-Brunswick-Canada/Summer-2027--Indigenous-Student-Internship--New-Brunswick_R-0000193781",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Newfoundland and Labrador",
+  "location": "HAPPY VALLEY-GOOSE BAY, Newfoundland and Labrador, Canada; ST. JOHN'S, Newfoundland and Labrador, Canada; PLACENTIA, Newfoundland and Labrador, Canada; CORNER BROOK, Newfoundland and Labrador, Canada; GRAND FALLS-WINDSOR, Newfoundland and Labrador, Canada; GANDER, Newfoundland and Labrador, Canada; STEPHENVILLE, Newfoundland and Labrador, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HAPPY-VALLEY-GOOSE-BAY-Newfoundland-and-Labrador-Canada/Summer-2027--Indigenous-Student-Internship--Newfoundland-and-Labrador_R-0000193780",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, North Western Ontario",
+  "location": "THUNDER BAY, Ontario, Canada; GREATER SUDBURY / GRAND SUDBURY, Ontario, Canada; DRYDEN, Ontario, Canada; KENORA, Ontario, Canada; TIMMINS, Ontario, Canada; SAULT STE. MARIE, Ontario, Canada; FORT FRANCES, Ontario, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/THUNDER-BAY-Ontario-Canada/Summer-2027--Indigenous-Student-Internship--North-Western-Ontario_R-0000193782",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Nova Scotia",
+  "location": "CAPE BRETON, Nova Scotia, Canada; TRURO, Nova Scotia, Canada; KENTVILLE, Nova Scotia, Canada; YARMOUTH, Nova Scotia, Canada; WINDSOR, Nova Scotia, Canada; HALIFAX, Nova Scotia, Canada; DIGBY, Nova Scotia, Canada; BRIDGEWATER, Nova Scotia, Canada; EAST HANTS, Nova Scotia, Canada; PICTOU, Nova Scotia, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/CAPE-BRETON-Nova-Scotia-Canada/Summer-2027--Indigenous-Student-Internship--Nova-Scotia_R-0000193779",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Ontario North and East",
+  "location": "OTTAWA, Ontario, Canada; BARRIE, Ontario, Canada; CORNWALL, Ontario, Canada; WHITBY, Ontario, Canada; KINGSTON, Ontario, Canada; ORILLIA, Ontario, Canada; COLLINGWOOD, Ontario, Canada; NORTH BAY, Ontario, Canada; RIDEAU LAKES, Ontario, Canada; BELLEVILLE, Ontario, Canada; PETERBOROUGH, Ontario, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/OTTAWA-Ontario-Canada/Summer-2027--Indigenous-Student-Internship--Ontario-North-and-East_R-0000193790",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Prince Edward Island",
+  "location": "CHARLOTTETOWN, Prince Edward Island, Canada; GRENVILLE PARISH, Prince Edward Island, Canada; SUMMERSIDE, Prince Edward Island, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/CHARLOTTETOWN-Prince-Edward-Island-Canada/Summer-2027--Indigenous-Student-Internship--Prince-Edward-Island_R-0000193783",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, Saskatchewan",
+  "location": "REGINA, Saskatchewan, Canada; MELFORT, Saskatchewan, Canada; SWIFT CURRENT, Saskatchewan, Canada; SASKATOON, Saskatchewan, Canada; YORKTON, Saskatchewan, Canada; PRINCE ALBERT, Saskatchewan, Canada; MOOSE JAW, Saskatchewan, Canada; HUMBOLDT, Saskatchewan, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/REGINA-Saskatchewan-Canada/Summer-2027--Indigenous-Student-Internship--Saskatchewan_R-0000193785",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, South Western Ontario",
+  "location": "GUELPH, Ontario, Canada; STRATFORD, Ontario, Canada; WINDSOR, Ontario, Canada; SARNIA, Ontario, Canada; MILTON, Ontario, Canada; WATERLOO, Ontario, Canada; HAMILTON, Ontario, Canada; OAKVILLE, Ontario, Canada; CAMBRIDGE, Ontario, Canada; ORANGEVILLE, Ontario, Canada; LONDON, Ontario, Canada; BURLINGTON, Ontario, Canada; BRANTFORD, Ontario, Canada; ST. CATHARINES, Ontario, Canada; KITCHENER, Ontario, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/GUELPH-Ontario-Canada/Summer-2027--Indigenous-Student-Internship--South-Western-Ontario_R-0000193767",
+  "posted": "2026-11-27",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Sapitbusinesssysteme",
@@ -1922,7 +2400,9 @@
   "posted": "2026-11-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Java, JavaScript, software practice"
  },
  {
   "company": "Sapitbusinesssysteme",
@@ -1933,18 +2413,9 @@
   "posted": "2026-11-13",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
- },
- {
-  "company": "Sapitbusinesssysteme",
-  "title": "SAP iXp Intern – Concur Travel Core & AI Software Developer",
-  "location": "Vancouver, British Columbia, Canada",
-  "term_raw": "",
-  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160955034-sap-ixp-intern-concur-travel-core-ai-software-developer",
-  "posted": "2026-11-11",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, SQL, JavaScript, ML/AI, software practice"
  },
  {
   "company": "Sapitbusinesssysteme",
@@ -1955,7 +2426,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "CS degree, BI tools"
  },
  {
   "company": "Saputo",
@@ -1966,7 +2439,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "CS degree"
  },
  {
   "company": "Saputo",
@@ -1977,7 +2452,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, data science, BI tools"
  },
  {
   "company": "Saputo",
@@ -1988,7 +2465,9 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Saputo",
@@ -1999,7 +2478,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Saputo",
@@ -2010,7 +2491,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Saputo",
@@ -2021,7 +2504,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Saputo",
@@ -2032,7 +2517,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Saputo",
@@ -2043,7 +2530,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Saputo",
@@ -2054,7 +2543,9 @@
   "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Sbdinc",
@@ -2065,7 +2556,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "SQL, BI tools"
  },
  {
   "company": "Scotiabank",
@@ -2076,7 +2569,9 @@
   "posted": "2026-11-05",
   "source": "Career sites",
   "origin": "Scotiabank",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "C/C++, SQL, JavaScript"
  },
  {
   "company": "Scotiabank",
@@ -2087,7 +2582,9 @@
   "posted": "2026-11-05",
   "source": "Career sites",
   "origin": "Scotiabank",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, C/C++, SQL, JavaScript, ML/AI"
  },
  {
   "company": "Scotiabank",
@@ -2098,7 +2595,9 @@
   "posted": "2026-11-18",
   "source": "Career sites",
   "origin": "Scotiabank",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, quant/stats"
  },
  {
   "company": "Shopify",
@@ -2109,7 +2608,9 @@
   "posted": "",
   "source": "Career sites",
   "origin": "Shopify",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, SQL, ML/AI"
  },
  {
   "company": "Shopify",
@@ -2120,7 +2621,9 @@
   "posted": "",
   "source": "Career sites",
   "origin": "Shopify",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, SQL"
  },
  {
   "company": "Shopify",
@@ -2131,18 +2634,9 @@
   "posted": "",
   "source": "Career sites",
   "origin": "Shopify",
-  "reopened": ""
- },
- {
-  "company": "Soti",
-  "title": "Software Developer Intern (May 2027 - 12 months)",
-  "location": "Mississauga, Canada – Meadowvale Office (HQ)",
-  "term_raw": "",
-  "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677",
-  "posted": "2026-11-10",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "SQL, data engineering, data science"
  },
  {
   "company": "Soti",
@@ -2153,7 +2647,9 @@
   "posted": "2026-11-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, ML/AI, software practice"
  },
  {
   "company": "Soti",
@@ -2164,7 +2660,9 @@
   "posted": "2026-11-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, ML/AI, software practice"
  },
  {
   "company": "Soti",
@@ -2175,7 +2673,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, ML/AI, software practice"
  },
  {
   "company": "Soti",
@@ -2186,7 +2686,9 @@
   "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, software practice"
  },
  {
   "company": "Soti",
@@ -2197,7 +2699,9 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, ML/AI, software practice, scripting/automation"
  },
  {
   "company": "Sun Life",
@@ -2208,7 +2712,9 @@
   "posted": "2026-10-29",
   "source": "Career sites",
   "origin": "Sun Life",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Sun Life",
@@ -2219,7 +2725,9 @@
   "posted": "2026-10-29",
   "source": "Career sites",
   "origin": "Sun Life",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Sun Life",
@@ -2230,7 +2738,9 @@
   "posted": "2026-10-29",
   "source": "Career sites",
   "origin": "Sun Life",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Sun Life",
@@ -2241,7 +2751,9 @@
   "posted": "2026-10-29",
   "source": "Career sites",
   "origin": "Sun Life",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Sun Life",
@@ -2252,7 +2764,9 @@
   "posted": "2026-10-29",
   "source": "Career sites",
   "origin": "Sun Life",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Sun Life",
@@ -2263,7 +2777,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "Sun Life",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Super.com",
@@ -2274,7 +2790,35 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, ML/AI, data engineering, cloud/DevOps, BI tools"
+ },
+ {
+  "company": "Synopsys",
+  "title": "Summer 2027: Computational Fluid Dynamics (CFD) Testing Internship",
+  "location": "Waterloo, Ontario, CANADA",
+  "term_raw": "May 2027, 8 months",
+  "url": "https://careers.synopsys.com/en/job/waterloo/summer-2027-computational-fluid-dynamics-cfd-testing-internship/44408/103833808176",
+  "posted": "2026-11-26",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python, C/C++"
+ },
+ {
+  "company": "Synopsys",
+  "title": "Summer 2027: Electronics Engineering Internship (16-Month Co-op)",
+  "location": "Mississauga, CANADA",
+  "term_raw": "May 2027, 16 months",
+  "url": "https://careers.synopsys.com/en/job/mississauga/summer-2027-electronics-engineering-internship-16-month-co-op/44408/103833808160",
+  "posted": "2026-11-26",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "chip",
+  "tech_reason": "chip design: analog/mixed-signal, PCB"
  },
  {
   "company": "TMX Group",
@@ -2285,7 +2829,9 @@
   "posted": "2026-11-12",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, JavaScript, ML/AI, data engineering, software practice"
  },
  {
   "company": "TMX Group",
@@ -2296,7 +2842,9 @@
   "posted": "2026-11-12",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, JavaScript, ML/AI, data engineering, software practice"
  },
  {
   "company": "TMX Group",
@@ -2307,7 +2855,9 @@
   "posted": "2026-10-29",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, data engineering, cloud/DevOps, software practice, quant/stats"
  },
  {
   "company": "TMX Group",
@@ -2318,7 +2868,9 @@
   "posted": "2026-11-03",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "TMX Group",
@@ -2329,7 +2881,22 @@
   "posted": "2026-11-26",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data science, BI tools"
+ },
+ {
+  "company": "TMX Group",
+  "title": "Canadian Capital Markets - Data Analyst Intern",
+  "location": "Toronto - 100 Adelaide St W, …",
+  "term_raw": "4 months",
+  "url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758",
+  "posted": "2026-11-26",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, data science, BI tools"
  },
  {
   "company": "TMX Group",
@@ -2340,7 +2907,9 @@
   "posted": "2026-11-20",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, data science, BI tools"
  },
  {
   "company": "TMX Group",
@@ -2351,7 +2920,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, data science, BI tools"
  },
  {
   "company": "TMX Group",
@@ -2362,7 +2933,9 @@
   "posted": "2026-10-30",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "TMX Group",
@@ -2373,7 +2946,9 @@
   "posted": "2026-11-17",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, cloud/DevOps, Linux/OS, software practice, scripting/automation"
  },
  {
   "company": "TMX Group",
@@ -2384,7 +2959,9 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, cloud/DevOps, Linux/OS, software practice, scripting/automation"
  },
  {
   "company": "TMX Group",
@@ -2395,7 +2972,9 @@
   "posted": "2026-11-11",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Linux/OS"
  },
  {
   "company": "TMX Group",
@@ -2406,7 +2985,9 @@
   "posted": "2026-11-20",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, cloud/DevOps, security, scripting/automation"
  },
  {
   "company": "TMX Group",
@@ -2417,7 +2998,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, cloud/DevOps, security, scripting/automation"
  },
  {
   "company": "TMX Group",
@@ -2428,7 +3011,9 @@
   "posted": "2026-11-02",
   "source": "Career sites",
   "origin": "TMX Group",
-  "reopened": ""
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "TRC Companies",
@@ -2439,7 +3024,9 @@
   "posted": "2026-11-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, scripting/automation, data science"
  },
  {
   "company": "Tecsys Inc.",
@@ -2450,7 +3037,9 @@
   "posted": "2026-11-23",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Tecsys Inc.",
@@ -2461,7 +3050,9 @@
   "posted": "2026-11-25",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Thales",
@@ -2472,18 +3063,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
- },
- {
-  "company": "Thalesgroup",
-  "title": "Member of Technical Staff- Intern",
-  "location": "Ottawa, Ontario, K1A 0A1",
-  "term_raw": "",
-  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0348683EXTERNALENGLOBAL",
-  "posted": "2026-11-20",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Thomson Reuters",
@@ -2494,7 +3076,9 @@
   "posted": "2026-08-17",
   "source": "Career sites",
   "origin": "Thomson Reuters",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML/AI, cloud/DevOps, data science"
  },
  {
   "company": "Thomson Reuters",
@@ -2505,7 +3089,9 @@
   "posted": "2026-11-04",
   "source": "Career sites",
   "origin": "Thomson Reuters",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "Python, ML frameworks, ML/AI, cloud/DevOps"
  },
  {
   "company": "Unknown company",
@@ -2516,7 +3102,9 @@
   "posted": "2026-11-26",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "security"
  },
  {
   "company": "Unknown company",
@@ -2527,7 +3115,9 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Unknown company",
@@ -2538,7 +3128,9 @@
   "posted": "2026-11-20",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "CS degree"
  },
  {
   "company": "Unknown company",
@@ -2549,7 +3141,9 @@
   "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "CS degree"
  },
  {
   "company": "Valsoft Corporation",
@@ -2560,7 +3154,9 @@
   "posted": "2026-11-24",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
  },
  {
   "company": "Videotron",
@@ -2571,6 +3167,8 @@
   "posted": "2026-11-17",
   "source": "Foorilla",
   "origin": "Foorilla",
-  "reopened": ""
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Linux/OS, networking"
  }
 ]
