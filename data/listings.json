@@ -13,19 +13,6 @@
   "tech_reason": "Python, SQL, ML/AI, BI tools"
  },
  {
-  "company": "Acumatica",
-  "title": "Intern Developer/ Stagiaire développeur",
-  "location": "Montreal, QC, Canada",
-  "term_raw": "4 months",
-  "url": "https://jobs.smartrecruiters.com/Acumatica/744000161353959-intern-developer-stagiaire-developpeur-",
-  "posted": "2026-11-12",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "C/C++, SQL, software practice"
- },
- {
   "company": "Aecom2",
   "title": "Civil-Environmental Engineering Intern",
   "location": "Calgary, AB, Canada",
@@ -50,45 +37,6 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python"
- },
- {
-  "company": "Aimco",
-  "title": "Intern, Test Automation (12-month term)",
-  "location": "Edmonton, Canada",
-  "term_raw": "12 months",
-  "url": "https://aimco.wd10.myworkdayjobs.com/en-US/AIMCoCareers/job/Edmonton/Intern--Test-Automation--12-month-term-_JR100958",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, SQL, ML/AI, cloud/DevOps, scripting/automation"
- },
- {
-  "company": "Alstom",
-  "title": "Intern in Project Management Systems & Tools Development Support (SUMMER 2027)",
-  "location": "Saint-Bruno, QC, CA",
-  "term_raw": "",
-  "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Intern-in-Project-Management-Systems-&-Tools-Development-Support-%28SUMMER-2027%29-QC/1458041233/",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Alstom",
-  "title": "Stagiaire Analyste Données Planning (H/F)",
-  "location": "La Pocatiere, QC, CA",
-  "term_raw": "",
-  "url": "https://jobsearch.alstom.com/job/La-Pocatiere-Stagiaire-Analyste-Donn%C3%A9es-Planning-%28HF%29-QC/1457268833/",
-  "posted": "2026-11-13",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
  },
  {
   "company": "Altera",
@@ -138,19 +86,6 @@
   "posted": "2026-11-19",
   "source": "Career sites",
   "origin": "Altera",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, scripting/automation"
- },
- {
-  "company": "Altera",
-  "title": "FPGA Software Engineer Intern",
-  "location": "Toronto, Ontario, Canada",
-  "term_raw": "",
-  "url": "https://altera.wd1.myworkdayjobs.com/en-US/Altera/job/Toronto-Ontario-Canada/FPGA-Software-Engineer-Intern_R03445",
-  "posted": "2026-11-19",
-  "source": "Foorilla",
-  "origin": "Foorilla",
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, scripting/automation"
@@ -312,19 +247,6 @@
   "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, other languages, ML/AI, data engineering, cloud/DevOps, Linux/OS, software practice"
  },
  {
-  "company": "Analogdevices",
-  "title": "Product Engineering (Prod Dev) Intern",
-  "location": "Canada, Ottawa",
-  "term_raw": "",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447",
-  "posted": "2026-11-12",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "chip",
-  "tech_reason": "chip design: analog/mixed-signal, chip verification"
- },
- {
   "company": "Bank of Montreal",
   "title": "Commercial Banking Rotational Internship (Office of Chief Data & Analytics, Business Enablement and Strategic Initiatives), Summer 2027 - 4 Months",
   "location": "Toronto, ON, CAN",
@@ -378,6 +300,19 @@
  },
  {
   "company": "Bank of Montreal",
+  "title": "Quantitative Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+  "location": "Toronto, ON, CAN",
+  "term_raw": "",
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
+  "posted": "2026-11-06",
+  "source": "Career sites",
+  "origin": "Bank of Montreal",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML/AI, data engineering, software practice, quant/stats, data science"
+ },
+ {
+  "company": "Bank of Montreal",
   "title": "Treasury & Payment Solutions Strategy Internship, Summer 2027 (4 months)",
   "location": "Toronto, ON, CAN",
   "term_raw": "",
@@ -388,19 +323,6 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Boson AI",
-  "title": "Internship - MScAC 2027",
-  "location": "Toronto",
-  "term_raw": "May 2027, 8 months",
-  "url": "https://jobs.lever.co/bosonai/3b66f322-55eb-4c4b-9b36-028dfcdd85e9",
-  "posted": "2026-10-23",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, C/C++, JavaScript, ML frameworks, ML/AI, data engineering, scripting/automation"
  },
  {
   "company": "Brave",
@@ -559,32 +481,6 @@
   "tech_reason": "no programming skills or CS degree named"
  },
  {
-  "company": "Canadiansolar",
-  "title": "Data Engineering Intern",
-  "location": "Kitchener, ON, Canada",
-  "term_raw": "",
-  "url": "https://canadiansolar.wd5.myworkdayjobs.com/en-US/estorage/job/Kitchener-ON/Data-Engineering-Intern_10001603-2",
-  "posted": "2026-11-19",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice"
- },
- {
-  "company": "Canadiansolar",
-  "title": "Data Engineering Intern",
-  "location": "Kitchener, ON, Canada",
-  "term_raw": "",
-  "url": "https://canadiansolar.wd5.myworkdayjobs.com/en-US/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
-  "posted": "2026-11-19",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice"
- },
- {
   "company": "Career Page",
   "title": "Backend Developer - intern",
   "location": "Hawkesbury, ON, Canada",
@@ -635,19 +531,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, SQL, JavaScript, ML/AI, BI tools"
- },
- {
-  "company": "Celestica",
-  "title": "Student Intern, Salesforce Developer 1",
-  "location": "Toronto, ON, CA",
-  "term_raw": "May 2027, 16 months",
-  "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Salesforce-Developer-1-ON/1458172833/",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, SQL, Salesforce dev, software practice"
  },
  {
   "company": "Charlesriverassociates",
@@ -791,32 +674,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, networking"
- },
- {
-  "company": "Ciena",
-  "title": "Technical Solution Engineer (Intern), SE&I",
-  "location": "Canada- Ottawa- 385 Terry Fox- Bldg …",
-  "term_raw": "January 2027, 4 months",
-  "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Technical-Solution-Engineer--Intern---SE-I_R032114",
-  "posted": "2026-11-13",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, networking"
- },
- {
-  "company": "City of Ontario",
-  "title": "Administrative Intern - Fire Technology",
-  "location": "Ontario",
-  "term_raw": "",
-  "url": "https://www.governmentjobs.com/careers/ontario/jobs/5514803-0",
-  "posted": "2026-11-10",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, SQL, data science, BI tools"
  },
  {
   "company": "Clio",
@@ -975,19 +832,6 @@
   "tech_reason": "CS degree, C/C++, ML/AI, software practice"
  },
  {
-  "company": "Fis",
-  "title": "Intern, Business Systems Analyst",
-  "location": "CAN TRNT Virtual, Canada",
-  "term_raw": "8 months",
-  "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/CAN-TRNT-Virtual/Intern--Business-Systems-Analyst_JR0308628",
-  "posted": "2026-11-19",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
   "company": "Gerdau",
   "title": "Accounting Intern",
   "location": "Whitby, Ontario, CA, L1N 5T1",
@@ -1014,45 +858,6 @@
   "tech_reason": "CS degree, ML/AI, cloud/DevOps, software practice, data science"
  },
  {
-  "company": "Grainger",
-  "title": "GCAN Customer Experience Intern",
-  "location": "THORNHILL, ON, CA, L3T 7W8",
-  "term_raw": "May 2027",
-  "url": "https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Customer-Experience-Intern-ON-L3T-7W8/1450621700/",
-  "posted": "2026-11-13",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "SQL, BI tools"
- },
- {
-  "company": "Grainger",
-  "title": "GCAN Finance Analyst Intern",
-  "location": "THORNHILL, ON, CA, L3T 7W8",
-  "term_raw": "May 2027",
-  "url": "https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Finance-Analyst-Intern-ON-L3T-7W8/1450631500/",
-  "posted": "2026-11-13",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Hitachi",
-  "title": "Data and Business Intelligence Analyst, Intern",
-  "location": "(RSBU) Toronto, Canada",
-  "term_raw": "",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/Data-and-Business-Intelligence-Analyst--Intern_R0151457",
-  "posted": "2026-11-24",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text"
- },
- {
   "company": "Homedepot",
   "title": "Intern, Full Stack Software Developer",
   "location": "CANADA STORE SUPPORT CENTER - 7000, …",
@@ -1077,19 +882,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, ML/AI, software practice"
- },
- {
-  "company": "Huawei Technologies Canada",
-  "title": "Intern Researcher - Recursive Self-Improvement (RSI)",
-  "location": "Montreal, Quebec, Canada",
-  "term_raw": "",
-  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, ML frameworks, ML/AI, software practice"
  },
  {
   "company": "IBM",
@@ -1157,19 +949,6 @@
   "tech_reason": "CS degree, C/C++, ML frameworks, ML/AI, software practice"
  },
  {
-  "company": "Intel",
-  "title": "Graphics Hardware Validation Undergraduate Engineering Intern",
-  "location": "CAN - - Toronto, Canada",
-  "term_raw": "",
-  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535",
-  "posted": "2026-11-23",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text"
- },
- {
   "company": "Kinaxis",
   "title": "Intern Full Stack Developer (C#)",
   "location": "Ottawa, Canada",
@@ -1189,32 +968,6 @@
   "term_raw": "",
   "url": "https://careers-kinaxis.icims.com/jobs/35343/intern-full-stack-developer-%28c%23%29/job?in_iframe=1",
   "posted": "2026-11-20",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text"
- },
- {
-  "company": "Lincolnelectric",
-  "title": "Software Engineering Spring 2027 Internship (Remote - Canada)",
-  "location": "Hamilton, ON, CA, L9H 7L8",
-  "term_raw": "16 months",
-  "url": "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, JavaScript, cloud/DevOps, software practice"
- },
- {
-  "company": "Lumentum",
-  "title": "AI Engineer - Co-op/Intern",
-  "location": "Canada - Ottawa (Bill Leathem)",
-  "term_raw": "",
-  "url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/Canada---Ottawa-Bill-Leathem/AI-Engineer---Co-op-Intern_20261778",
-  "posted": "2026-11-16",
   "source": "Foorilla",
   "origin": "Foorilla",
   "reopened": "",
@@ -1311,32 +1064,6 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, SQL, quant/stats"
- },
- {
-  "company": "Marvell",
-  "title": "Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op",
-  "location": "CA-ON - Ottawa, Canada",
-  "term_raw": "",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525",
-  "posted": "2026-11-13",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++"
- },
- {
-  "company": "Marvell",
-  "title": "System Engineer - Optical DSP Intern (PhD) - Co-Op 2027",
-  "location": "CA-ON - Ontario - Toronto, Canada",
-  "term_raw": "",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/CA-ON---Ontario---Toronto/System-Engineer---Optical-DSP-Intern--PhD----Co-Op-2027_2604424",
-  "posted": "2026-11-16",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, C/C++, other languages, software practice, quant/stats"
  },
  {
   "company": "Method",
@@ -1470,19 +1197,6 @@
  },
  {
   "company": "NVIDIA",
-  "title": "ASIC Verification Intern - Summer 2027",
-  "location": "Canada, Toronto",
-  "term_raw": "",
-  "url": "https://nvidia.eightfold.ai/careers/job/893398235775",
-  "posted": "2026-11-25",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "chip",
-  "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC, chip verification"
- },
- {
-  "company": "NVIDIA",
   "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027",
   "location": "Canada, Toronto",
   "term_raw": "",
@@ -1594,19 +1308,6 @@
   "posted": "2026-11-17",
   "source": "Career sites",
   "origin": "Qualcomm",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, ML/AI, Linux/OS"
- },
- {
-  "company": "Qualcomm",
-  "title": "FY27 Intern - AI/Machine Learning Internship Internship - Canada (16 months)",
-  "location": "Markham, Ontario, Canada",
-  "term_raw": "16 months",
-  "url": "https://qualcomm.eightfold.ai/careers/job/446722176432",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, ML/AI, Linux/OS"
@@ -1795,19 +1496,6 @@
  },
  {
   "company": "Qualcomm",
-  "title": "FY27 Intern - GPU Compiler Development Internship - Canada (4 months)",
-  "location": "Markham, Ontario, Canada",
-  "term_raw": "4 months",
-  "url": "https://qualcomm.eightfold.ai/careers/job/446722198182",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, scripting/automation"
- },
- {
-  "company": "Qualcomm",
   "title": "FY27 Intern - High-Speed Electrical and Optical Systems Validation Co-Op - Canada (4 months)",
   "location": "Ottawa, Ontario, Canada",
   "term_raw": "4 months",
@@ -1935,32 +1623,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, Linux/OS, software practice, scripting/automation, embedded/firmware"
- },
- {
-  "company": "Roblox",
-  "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
-  "location": "Vancouver, British Columbia, Canada",
-  "term_raw": "",
-  "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
-  "posted": "2026-11-19",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, C/C++"
- },
- {
-  "company": "Rocketlab",
-  "title": "Quality Engineering Intern Spring 2027",
-  "location": "Toronto, CAN",
-  "term_raw": "January 2027",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8205829003",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "Python"
  },
  {
   "company": "Royal Bank of Canada",
@@ -2406,19 +2068,6 @@
  },
  {
   "company": "Sapitbusinesssysteme",
-  "title": "SAP iXp Intern – CIS Software / AI Developer",
-  "location": "Montreal, QUEBEC, Canada",
-  "term_raw": "",
-  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161375795-sap-ixp-intern-cis-software-ai-developer",
-  "posted": "2026-11-13",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, Java, SQL, JavaScript, ML/AI, software practice"
- },
- {
-  "company": "Sapitbusinesssysteme",
   "title": "SAP iXp Intern – Project Management and Reporting",
   "location": "Vancouver, BC, Canada",
   "term_raw": "",
@@ -2429,19 +2078,6 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree, BI tools"
- },
- {
-  "company": "Saputo",
-  "title": "Intern, Automation & Operational Technology",
-  "location": "Head Office - Canadian Division (35), …",
-  "term_raw": "",
-  "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Saint-Laurent-QC/Intern--Automation---Operational-Technology_JR68363",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "CS degree"
  },
  {
   "company": "Saputo",
@@ -2458,89 +2094,11 @@
  },
  {
   "company": "Saputo",
-  "title": "Intern, Data Engineer Enterprise Analytics",
-  "location": "Georgetown, Canada",
-  "term_raw": "",
-  "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Mississauga-ON/Intern--Data-Engineer-Enterprise-Analytics_JR68381",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text"
- },
- {
-  "company": "Saputo",
-  "title": "Intern, Derivates Product Sales",
-  "location": "Head Office - Canadian Division (35), …",
-  "term_raw": "",
-  "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Saint-Laurent-QC/Intern--Derivates-Product-Sales_JR68559",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Saputo",
-  "title": "Intern, Maintenance Administrator",
-  "location": "Port Coquitlam, Canada",
-  "term_raw": "",
-  "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Port-Coquitlam-BC/Intern--Maintenance-Administrator_JR68386",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Saputo",
   "title": "Intern, Maintenance Attendant",
   "location": "Tavistock, Canada",
   "term_raw": "",
   "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Tavistock-ON/Intern--Maintenance-Attendant_JR68616",
   "posted": "2026-11-20",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Saputo",
-  "title": "Intern, Warehousing & Distribution",
-  "location": "Edmonton - Creit, Canada",
-  "term_raw": "",
-  "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Edmonton-AB/Intern--Warehousing---Distribution_JR68289",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Saputo",
-  "title": "Maintenance Administrator Intern",
-  "location": "Red Deer, Canada",
-  "term_raw": "",
-  "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Red-Deer-AB/Maintenance-Administrator-Intern_JR68310",
-  "posted": "2026-11-18",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "Saputo",
-  "title": "Maintenance Intern",
-  "location": "Edmonton, Canada",
-  "term_raw": "",
-  "url": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Edmonton-AB/Maintenance-Intern_JR68305",
-  "posted": "2026-11-18",
   "source": "Foorilla",
   "origin": "Foorilla",
   "reopened": "",
@@ -2678,32 +2236,6 @@
   "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, ML/AI, software practice"
  },
  {
-  "company": "Soti",
-  "title": "Software Developer Intern - SOTI XSight (May 2027 12 Months)",
-  "location": "Mississauga, Canada – Meadowvale Office (HQ)",
-  "term_raw": "",
-  "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718",
-  "posted": "2026-11-19",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, software practice"
- },
- {
-  "company": "Soti",
-  "title": "Software Developer in Test Intern (May 2027 12 Months)",
-  "location": "Mississauga, Canada – Meadowvale Office (HQ)",
-  "term_raw": "",
-  "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-in-Test-Intern--May-2027-12-Months-_R10676",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Java, C/C++, SQL, JavaScript, other languages, ML/AI, software practice, scripting/automation"
- },
- {
   "company": "Sun Life",
   "title": "Conseiller/Conseillère stagiaire, Programme de perfectionnement du conseiller -Possibilités d'emploi -futures/Advisor Trainee- Advisor Development Program -Future Opportunities",
   "location": "Laval, Quebec; Rouyn-Noranda, Quebec; Blainville, Quebec",
@@ -2835,19 +2367,6 @@
  },
  {
   "company": "TMX Group",
-  "title": "AI Engineering Intern",
-  "location": "Toronto - 100 Adelaide St W, …",
-  "term_raw": "4 months",
-  "url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
-  "posted": "2026-11-12",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, Java, JavaScript, ML/AI, data engineering, software practice"
- },
- {
-  "company": "TMX Group",
   "title": "Analyst, Market Insights Intern",
   "location": "Toronto - 100 Adelaide St W",
   "term_raw": "4 months",
@@ -2952,19 +2471,6 @@
  },
  {
   "company": "TMX Group",
-  "title": "DevOps Analyst Intern",
-  "location": "Montreal - 1190 av. des Canadiens-de-Montreal, …",
-  "term_raw": "4 months",
-  "url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/DevOps-Analyst-Intern_R-6724",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, cloud/DevOps, Linux/OS, software practice, scripting/automation"
- },
- {
-  "company": "TMX Group",
   "title": "IT Support Intern",
   "location": "Montreal - 1190 av. des Canadiens-de-Montreal",
   "term_raw": "4 months",
@@ -3055,19 +2561,6 @@
   "tech_reason": "no posting text"
  },
  {
-  "company": "Thales",
-  "title": "Member of Technical Staff- Intern",
-  "location": "Ottawa - Palladium, Canada",
-  "term_raw": "",
-  "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ottawa/Member-of-Technical-Staff--Intern_R0348683-2",
-  "posted": "2026-11-20",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text"
- },
- {
   "company": "Thomson Reuters",
   "title": "Applied Research Intern (NLP/ML/GenAI)",
   "location": "Canada, Toronto, Ontario",
@@ -3108,37 +2601,11 @@
  },
  {
   "company": "Unknown company",
-  "title": "Internship – AI Developer (5 positions) (IMS/ADB)",
-  "location": "Montreal, QC, Canada",
-  "term_raw": "",
-  "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/37817",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text"
- },
- {
-  "company": "Unknown company",
   "title": "Research Intern - AI Serving Systems and Hardware - Microsoft Research",
   "location": "Canada, British Columbia, Vancouver",
   "term_raw": "",
   "url": "https://apply.careers.microsoft.com/careers/apply?pid=/careers/job/1970393557076203",
   "posted": "2026-11-20",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "CS degree"
- },
- {
-  "company": "Unknown company",
-  "title": "Research Intern - Model Foundations for Knowledge & Reasoning - Microsoft Research",
-  "location": "Canada, British Columbia, Vancouver",
-  "term_raw": "",
-  "url": "https://apply.careers.microsoft.com/careers/apply?pid=/careers/job/1970393557075474",
-  "posted": "2026-11-19",
   "source": "Foorilla",
   "origin": "Foorilla",
   "reopened": "",
@@ -3157,18 +2624,5 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text"
- },
- {
-  "company": "Videotron",
-  "title": "Stagiaire Analyste solution IP affaire",
-  "location": "Montréal, QC, Canada",
-  "term_raw": "",
-  "url": "https://jobs.smartrecruiters.com/Videotron/744000162112100-stagiaire-analyste-solution-ip-affaire",
-  "posted": "2026-11-17",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, Linux/OS, networking"
  }
 ]
