@@ -391,6 +391,19 @@
  },
  {
   "company": "CAE",
+  "title": "C-IT-175 IT Technologist Intern",
+  "location": "Montreal (St. Laurent)",
+  "term_raw": "",
+  "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-IT-175-IT-Technologist-Intern_124556",
+  "posted": "2026-11-30",
+  "source": "Career sites",
+  "origin": "CAE",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "CS degree"
+ },
+ {
+  "company": "CAE",
   "title": "C-MO-420 Manufacturing Operations Management Intern",
   "location": "Montreal (St. Laurent)",
   "term_raw": "6 months",
@@ -401,19 +414,6 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named"
- },
- {
-  "company": "CAE",
-  "title": "Stagiaire  - Intelligence artificielle",
-  "location": "Montreal (St. Laurent)",
-  "term_raw": "",
-  "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire----Intelligence-artificielle_123902",
-  "posted": "2026-10-06",
-  "source": "Career sites",
-  "origin": "CAE",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, Java, C/C++, ML frameworks, ML/AI, software practice"
  },
  {
   "company": "CAE",
@@ -455,19 +455,6 @@
   "tech_reason": "Python, Java, SQL, other languages, ML/AI, data engineering, cloud/DevOps, scripting/automation"
  },
  {
-  "company": "CAE",
-  "title": "Stagiaire spécialiste de l’intégration en cybersécurité",
-  "location": "Montreal (St. Laurent)",
-  "term_raw": "",
-  "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire-spcialiste-de-l-intgration-en-cyberscurit_123941",
-  "posted": "2026-10-19",
-  "source": "Career sites",
-  "origin": "CAE",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, cloud/DevOps, Linux/OS, security"
- },
- {
   "company": "CIBC",
   "title": "First Nations, Inuit, or Métis Students Co-op and Internship Opportunities (Summer 2027)",
   "location": "Toronto, ON; New Brunswick VIRTUAL; Alberta VIRTUAL; Newfoundland VIRTUAL; British Columbia VIRTUAL; Nova Scotia VIRTUAL; Saskatchewan VIRTUAL; Manitoba VIRTUAL; Ontario VIRTUAL",
@@ -504,7 +491,7 @@
   "origin": "Foorilla",
   "reopened": "",
   "tech": "yes",
-  "tech_reason": "CS degree, ML/AI, scripting/automation, quant/stats"
+  "tech_reason": "CS degree, ML/AI, data engineering, scripting/automation, quant/stats"
  },
  {
   "company": "Celestica",
@@ -715,6 +702,19 @@
   "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI, quant/stats, data science"
  },
  {
+  "company": "Current Openings",
+  "title": "Integration Analyst Intern (Co-op)",
+  "location": "Montreal, Quebec, Canada",
+  "term_raw": "",
+  "url": "https://apply.workable.com/j/658D76B5D5/apply",
+  "posted": "2026-11-24",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text"
+ },
+ {
   "company": "Desjardins",
   "title": "Agricultural account manager intern",
   "location": "Montréal; Québec",
@@ -923,19 +923,6 @@
   "tech_reason": "no posting text"
  },
  {
-  "company": "Intact",
-  "title": "Corporate Finance Intern- 4 month Internship/Co-op (Summer 2027)",
-  "location": "Toronto, Ontario, CAN",
-  "term_raw": "",
-  "url": "https://intactfc.wd3.myworkdayjobs.com/intactfc/job/Toronto-Ontario-CAN/Corporate-Finance-Intern--4-month-Internship-Co-op--Summer-2027-_R156864-1",
-  "posted": "2026-11-23",
-  "source": "Career sites",
-  "origin": "Intact",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named"
- },
- {
   "company": "Intel",
   "title": "Compiler Engineering Graduate Intern",
   "location": "Canada, Toronto",
@@ -1054,6 +1041,19 @@
  },
  {
   "company": "Manulife Financial",
+  "title": "Winter Co-op 2027 - Strategy Intern (4-8 Months)",
+  "location": "CAN, Ontario, Toronto, 200 Bloor Street East; Toronto, Ontario; Waterloo, Ontario; Halifax, Nova Scotia",
+  "term_raw": "",
+  "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-Ontario-Toronto-200-Bloor-Street-East/Winter-Co-op-2027---Strategy-Intern--4-8-Months-_JR26091943",
+  "posted": "2026-11-30",
+  "source": "Career sites",
+  "origin": "Manulife Financial",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Manulife Financial",
   "title": "Winter Co-op 2027 – General Account Investments Business Architecture",
   "location": "Toronto, Ontario",
   "term_raw": "",
@@ -1119,19 +1119,6 @@
  },
  {
   "company": "Microsoft",
-  "title": "Solution Engineering Internship Opportunities",
-  "location": "Canada, Ontario, Toronto",
-  "term_raw": "",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557045545",
-  "posted": "2026-11-16",
-  "source": "Career sites",
-  "origin": "Microsoft",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, cloud/DevOps"
- },
- {
-  "company": "Microsoft",
   "title": "Stagiaire en recherche - apprentissage automatique; Research Intern - Machine Learning",
   "location": "Canada, Québec, Montreal",
   "term_raw": "",
@@ -1168,19 +1155,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, C/C++, other languages, ML/AI, data engineering, Linux/OS, software practice, security, scripting/automation"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "Software Development 2026 Co-Op",
-  "location": "ONT39, Canada",
-  "term_raw": "",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/ONT39/Software-Development-2026-Co-Op_R70838",
-  "posted": "2026-11-19",
-  "source": "Career sites",
-  "origin": "Motorola Solutions",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Java, C/C++, Linux/OS, software practice, scripting/automation"
  },
  {
   "company": "NVIDIA",
@@ -1220,19 +1194,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, Linux/OS, software practice, scripting/automation, embedded/firmware"
- },
- {
-  "company": "Nokia",
-  "title": "Optical Test Coop/Intern",
-  "location": "Canada",
-  "term_raw": "12 months",
-  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40113",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Nokia",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, ML/AI, cloud/DevOps, software practice, scripting/automation, data science"
  },
  {
   "company": "Ontario Teachers' Pension Plan",
@@ -1395,8 +1356,8 @@
   "title": "FY27 Intern - Deep Learning Research Internship - Canada (4 Months)",
   "location": "Markham, Ontario, Canada",
   "term_raw": "4 months",
-  "url": "https://careers.qualcomm.com/careers/job/446721828828",
-  "posted": "2026-10-28",
+  "url": "https://careers.qualcomm.com/careers/job/446721913898",
+  "posted": "2026-11-02",
   "source": "Career sites",
   "origin": "Qualcomm",
   "reopened": "",
@@ -1408,8 +1369,8 @@
   "title": "FY27 Intern - Deep Learning Research Internship - Canada (4 Months)",
   "location": "Markham, Ontario, Canada",
   "term_raw": "4 months",
-  "url": "https://careers.qualcomm.com/careers/job/446721913898",
-  "posted": "2026-11-02",
+  "url": "https://careers.qualcomm.com/careers/job/446721828828",
+  "posted": "2026-10-28",
   "source": "Career sites",
   "origin": "Qualcomm",
   "reopened": "",
@@ -1513,7 +1474,7 @@
   "location": "Markham, Ontario, Canada",
   "term_raw": "16 months",
   "url": "https://careers.qualcomm.com/careers/job/446721143440",
-  "posted": "2026-09-17",
+  "posted": "",
   "source": "Career sites",
   "origin": "Qualcomm",
   "reopened": "",
@@ -1916,7 +1877,20 @@
   "location": "LETHBRIDGE, Alberta, Canada; WOOD BUFFALO, Alberta, Canada; EDMONTON, Alberta, Canada; GRANDE PRAIRIE, Alberta, Canada; RED DEER, Alberta, Canada",
   "term_raw": "4 months",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/CALGARY-MAIN-BRANCH-339-8-AVE-SWCALGARY/Summer-2027--Indigenous-Student-Internship--Alberta_R-0000193787",
-  "posted": "2026-11-27",
+  "posted": "2026-11-30",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named"
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027- Indigenous Student Internship, British Columbia",
+  "location": "VANCOUVER, British Columbia, Canada; PENTICTON, British Columbia, Canada; COQUITLAM, British Columbia, Canada; OLIVER, British Columbia, Canada; WILLIAMS LAKE, British Columbia, Canada; CHILLIWACK, British Columbia, Canada; VERNON, British Columbia, Canada; TERRACE, British Columbia, Canada; NORTH VANCOUVER, British Columbia, Canada; SURREY, British Columbia, Canada; LANGLEY, British Columbia, Canada; SAANICH, British Columbia, Canada; QUESNEL, British Columbia, Canada; BURNABY, British Columbia, Canada; KAMLOOPS, British Columbia, Canada; RICHMOND, British Columbia, Canada; NANAIMO, British Columbia, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/VANCOUVER-British-Columbia-Canada/Summer-2027--Indigenous-Student-Internship--British-Columbia_R-0000193786",
+  "posted": "2026-11-30",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
@@ -1942,7 +1916,7 @@
   "location": "WINNIPEG, Manitoba, Canada; STEINBACH, Manitoba, Canada; BRANDON, Manitoba, Canada; DAUPHIN, Manitoba, Canada; THOMPSON, Manitoba, Canada; THE PAS, Manitoba, Canada; CHURCHILL, Manitoba, Canada",
   "term_raw": "4 months",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/WINNIPEG-Manitoba-Canada/Summer-2027--Indigenous-Student-Internship--Manitoba_R-0000193784",
-  "posted": "2026-11-27",
+  "posted": "2026-11-30",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
@@ -1981,7 +1955,7 @@
   "location": "THUNDER BAY, Ontario, Canada; GREATER SUDBURY / GRAND SUDBURY, Ontario, Canada; DRYDEN, Ontario, Canada; KENORA, Ontario, Canada; TIMMINS, Ontario, Canada; SAULT STE. MARIE, Ontario, Canada; FORT FRANCES, Ontario, Canada",
   "term_raw": "4 months",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/THUNDER-BAY-Ontario-Canada/Summer-2027--Indigenous-Student-Internship--North-Western-Ontario_R-0000193782",
-  "posted": "2026-11-27",
+  "posted": "2026-11-30",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
@@ -2033,7 +2007,7 @@
   "location": "REGINA, Saskatchewan, Canada; MELFORT, Saskatchewan, Canada; SWIFT CURRENT, Saskatchewan, Canada; SASKATOON, Saskatchewan, Canada; YORKTON, Saskatchewan, Canada; PRINCE ALBERT, Saskatchewan, Canada; MOOSE JAW, Saskatchewan, Canada; HUMBOLDT, Saskatchewan, Canada",
   "term_raw": "4 months",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/REGINA-Saskatchewan-Canada/Summer-2027--Indigenous-Student-Internship--Saskatchewan_R-0000193785",
-  "posted": "2026-11-27",
+  "posted": "2026-11-30",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
@@ -2562,19 +2536,6 @@
  },
  {
   "company": "Thomson Reuters",
-  "title": "Applied Research Intern (NLP/ML/GenAI)",
-  "location": "Canada, Toronto, Ontario",
-  "term_raw": "8 months",
-  "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Applied-Research-Intern--NLP-ML-GenAI-_JREQ202812",
-  "posted": "2026-08-17",
-  "source": "Career sites",
-  "origin": "Thomson Reuters",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, ML/AI, cloud/DevOps, data science"
- },
- {
-  "company": "Thomson Reuters",
   "title": "Research Scientist Intern",
   "location": "Canada, Toronto, Ontario",
   "term_raw": "",
@@ -2611,18 +2572,5 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree"
- },
- {
-  "company": "Valsoft Corporation",
-  "title": "Integration Analyst Intern (Co-op)",
-  "location": "Montreal, Quebec, Canada",
-  "term_raw": "",
-  "url": "https://apply.workable.com/j/658D76B5D5/apply",
-  "posted": "2026-11-24",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text"
  }
 ]
