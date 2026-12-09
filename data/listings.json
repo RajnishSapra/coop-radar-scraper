@@ -39,21 +39,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, tech competencies",
-  "last_seen": "2026-12-08"
- },
- {
-  "company": "Aecom2",
-  "title": "Civil-Environmental Engineering Intern",
-  "location": "Calgary, AB, Canada",
-  "term_raw": "May 2027",
-  "url": "https://jobs.smartrecruiters.com/AECOM2/744000163763619-civil-environmental-engineering-intern",
-  "posted": "2026-11-26",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "Python, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Aimco",
@@ -98,6 +84,34 @@
   "last_seen": "2026-11-29"
  },
  {
+  "company": "Alstom",
+  "title": "Stagiaire en ingénierie Vérification et test 1",
+  "location": "Saint-Bruno, QC, CA",
+  "term_raw": "",
+  "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-en-ing%C3%A9nierie-V%C3%A9rification-et-test-1-QC/1464023833/",
+  "posted": "2026-12-07",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, Linux/OS, software practice",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "company": "Alstom",
+  "title": "Verification and Test in Engineering Intern",
+  "location": "Saint-Bruno, QC, CA",
+  "term_raw": "",
+  "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Verification-and-Test-in-Engineering-Intern-QC/1464023733/",
+  "posted": "2026-12-07",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, C/C++, software practice, scripting/automation, tech competencies",
+  "last_seen": "2026-12-09"
+ },
+ {
   "company": "Altera",
   "title": "Embedded Solutions Intern",
   "location": "Toronto, Ontario, Canada",
@@ -110,20 +124,6 @@
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, C/C++, embedded/firmware",
   "last_seen": "2026-11-29"
- },
- {
-  "company": "Altera",
-  "title": "Embedded Solutions Intern",
-  "location": "Toronto, Ontario, Canada",
-  "term_raw": "",
-  "url": "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
-  "posted": "2026-11-24",
-  "source": "Career sites",
-  "origin": "Altera",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, Java, C/C++, embedded/firmware, tech competencies",
-  "last_seen": ""
  },
  {
   "company": "Altera",
@@ -165,7 +165,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Amazon",
@@ -333,7 +333,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Analysis Group",
@@ -347,7 +347,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Analysis Group",
@@ -361,7 +361,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Analysis Group",
@@ -375,7 +375,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Apple",
@@ -499,8 +499,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
+  "tech": "unsure",
+  "tech_reason": "tech department",
   "last_seen": ""
  },
  {
@@ -513,8 +513,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
+  "tech": "unsure",
+  "tech_reason": "tech department",
   "last_seen": ""
  },
  {
@@ -541,8 +541,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
+  "tech": "unsure",
+  "tech_reason": "tech department",
   "last_seen": ""
  },
  {
@@ -682,7 +682,7 @@
   "origin": "Bank of Montreal",
   "reopened": "",
   "tech": "yes",
-  "tech_reason": "CS degree, ML/AI, software practice, data science, tech competencies",
+  "tech_reason": "CS degree, ML/AI, software practice, data science, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -765,8 +765,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
+  "tech": "unsure",
+  "tech_reason": "tech department",
   "last_seen": ""
  },
  {
@@ -780,7 +780,7 @@
   "origin": "Bank of Montreal",
   "reopened": "",
   "tech": "unsure",
-  "tech_reason": "security",
+  "tech_reason": "security, tech department",
   "last_seen": ""
  },
  {
@@ -793,8 +793,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "software practice, tech competencies",
+  "tech": "yes",
+  "tech_reason": "software practice, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -807,8 +807,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "software practice, tech competencies",
+  "tech": "yes",
+  "tech_reason": "software practice, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -821,8 +821,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "software practice, tech competencies",
+  "tech": "yes",
+  "tech_reason": "software practice, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -1171,8 +1171,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "software practice, tech competencies",
+  "tech": "yes",
+  "tech_reason": "software practice, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -1185,8 +1185,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "software practice, tech competencies",
+  "tech": "yes",
+  "tech_reason": "software practice, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -1199,8 +1199,8 @@
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "software practice, tech competencies",
+  "tech": "yes",
+  "tech_reason": "software practice, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -1224,20 +1224,6 @@
   "term_raw": "",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Trade-Desk-Support-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031614",
   "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Treasury & Payment Solutions Strategy Internship, Summer 2027 (4 months)",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382",
-  "posted": "2026-11-10",
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
@@ -1317,31 +1303,31 @@
  },
  {
   "company": "CAE",
-  "title": "C-GSS-157 Business Intelligence and Applied AI Intern - Sustainable Procurement",
+  "title": "C-GSS-156  Supplier Data Agent Intern",
   "location": "Montreal (St. Laurent)",
-  "term_raw": "6 months",
-  "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
-  "posted": "2026-11-26",
+  "term_raw": "",
+  "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-156--Supplier-Data-Agent-Intern_124527-1",
+  "posted": "2026-12-08",
   "source": "Career sites",
   "origin": "CAE",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, ML/AI, data science, BI tools, tech competencies",
+  "reopened": "Reposted Dec 8 (first posted Nov 26)",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
  },
  {
   "company": "CAE",
   "title": "C-GSS-157 Business Intelligence and Applied AI Intern - Sustainable Procurement",
   "location": "Montreal - 8585 Cote-De-Liesse, QC, Canada",
-  "term_raw": "6 months",
+  "term_raw": "",
   "url": "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
   "posted": "2026-11-26",
   "source": "Foorilla",
   "origin": "Foorilla",
   "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, ML/AI, data science, BI tools, tech competencies",
-  "last_seen": "2026-12-08"
+  "tech": "unsure",
+  "tech_reason": "no posting text",
+  "last_seen": "2026-12-09"
  },
  {
   "company": "CAE",
@@ -1373,6 +1359,20 @@
  },
  {
   "company": "CAE",
+  "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
+  "location": "Montreal (St. Laurent)",
+  "term_raw": "",
+  "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "CAE",
+  "reopened": "Reposted Dec 8 (first posted Oct 28)",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
+  "company": "CAE",
   "title": "Stagiaire - Spécialiste de données",
   "location": "Montreal (St. Laurent)",
   "term_raw": "",
@@ -1397,6 +1397,34 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
+  "company": "CIBC",
+  "title": "Optimization & Process Engineering Analyst Co-op (16 Month Term)",
+  "location": "Toronto, ON",
+  "term_raw": "16 months",
+  "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Optimization---Process-Engineering-Analyst-Co-op--16-Month-Term-_2618669",
+  "posted": "2026-12-01",
+  "source": "Career sites",
+  "origin": "CIBC",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python, BI tools",
+  "last_seen": ""
+ },
+ {
+  "company": "CIBC",
+  "title": "Payments, Summer 2027 Associate (Master’s Student) – Alternate Solutions Group",
+  "location": "Toronto, ON",
+  "term_raw": "4 months",
+  "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
+  "posted": "2026-12-04",
+  "source": "Career sites",
+  "origin": "CIBC",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, quant/stats, BI tools",
   "last_seen": ""
  },
  {
@@ -1453,7 +1481,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, quant/stats",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Career Page",
@@ -1569,20 +1597,6 @@
  },
  {
   "company": "Ciena",
-  "title": "Automation engineer - Global Technical Support Intern",
-  "location": "Canada- Ottawa- 5050 Innovation- Bldg A",
-  "term_raw": "January 2027, 4 months",
-  "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186",
-  "posted": "2026-11-27",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, Linux/OS, scripting/automation, tech competencies",
-  "last_seen": "2026-12-08"
- },
- {
-  "company": "Ciena",
   "title": "Hardware (PCBA) Design and Verification Intern (Winter 2027 - 4 Months)",
   "location": "Ottawa",
   "term_raw": "January 2027, 4 months",
@@ -1671,7 +1685,7 @@
   "location": "Kanata, Ontario, Canada; Saint-Laurent, Quebec, Canada; Calgary, Alberta, Canada; Toronto, Ontario, Canada; Montreal, Quebec, Canada; Ottawa, Ontario, Canada",
   "term_raw": "",
   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111",
-  "posted": "2026-12-04",
+  "posted": "2026-12-08",
   "source": "Career sites",
   "origin": "Cisco",
   "reopened": "Reopened Dec 4 (first posted Nov 6)",
@@ -1817,7 +1831,105 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, security, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
+ },
+ {
+  "company": "Google",
+  "title": "Research Intern, PhD, Summer 2027",
+  "location": "Toronto, ON, Canada; Waterloo, ON, Canada",
+  "term_raw": "",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/104496653687235270-research-intern-phd-summer-2027",
+  "posted": "",
+  "source": "Career sites",
+  "origin": "Google",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, ML/AI, Linux/OS, data science, tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Google",
+  "title": "Research Intern, PhD, Summer 2027",
+  "location": "Montreal, QC, Canada",
+  "term_raw": "",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/131287072689267398-research-intern-phd-summer-2027",
+  "posted": "",
+  "source": "Career sites",
+  "origin": "Google",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, ML/AI, Linux/OS, data science, tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Google",
+  "title": "Software Developer Intern, PhD, Summer 2027",
+  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
+  "term_raw": "",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/112518690523488966-software-developer-intern-phd-summer-2027",
+  "posted": "",
+  "source": "Career sites",
+  "origin": "Google",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, ML/AI, software practice, tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Google",
+  "title": "Student Researcher, BS/MS, Winter-Summer 2027",
+  "location": "Montreal, QC, Canada",
+  "term_raw": "January - August 2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/104405499448828614-student-researcher-bsms-wintersummer-2027",
+  "posted": "",
+  "source": "Career sites",
+  "origin": "Google",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, ML/AI, software practice, data science, tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Google",
+  "title": "Student Researcher, BS/MS, Winter-Summer 2027",
+  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
+  "term_raw": "January - August 2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/114416552819729094-student-researcher-bsms-wintersummer-2027",
+  "posted": "",
+  "source": "Career sites",
+  "origin": "Google",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, ML/AI, software practice, data science, tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Google",
+  "title": "Student Researcher, PhD, Winter-Summer 2027",
+  "location": "Montreal, QC, Canada",
+  "term_raw": "January - August 2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/141525012002546374-student-researcher-phd-wintersummer-2027",
+  "posted": "",
+  "source": "Career sites",
+  "origin": "Google",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, ML/AI, software practice, data science, tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Google",
+  "title": "Student Researcher, PhD, Winter-Summer 2027",
+  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
+  "term_raw": "January - August 2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/75043041429070534-student-researcher-phd-wintersummer-2027",
+  "posted": "",
+  "source": "Career sites",
+  "origin": "Google",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, ML/AI, software practice, data science, tech competencies",
+  "last_seen": ""
  },
  {
   "company": "Grainger",
@@ -1859,7 +1971,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, ML/AI, software practice",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Helcim",
@@ -1873,7 +1985,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Hitachi",
@@ -1901,7 +2013,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, other languages, scripting/automation",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Homedepot",
@@ -1915,7 +2027,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, ML frameworks, ML/AI, cloud/DevOps, software practice, quant/stats, data science, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Homedepot",
@@ -1943,7 +2055,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, ML/AI, scripting/automation, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Huawei Technologies Canada",
@@ -1957,7 +2069,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, JavaScript, ML/AI, quant/stats",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Huawei Technologies Canada",
@@ -1971,7 +2083,21 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, ML frameworks, ML/AI, software practice, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
+ },
+ {
+  "company": "Huawei Technologies Canada",
+  "title": "Intern Researcher - Embodied AI",
+  "location": "Montréal , Quebec, Canada",
+  "term_raw": "",
+  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4",
+  "posted": "2026-12-07",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, ML frameworks, ML/AI",
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Huawei Technologies Canada",
@@ -2036,20 +2162,6 @@
   "term_raw": "",
   "url": "https://careers.ibm.com/careers/JobDetail?jobId=132833",
   "posted": "2026-11-17",
-  "source": "Career sites",
-  "origin": "IBM",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "no posting text",
-  "last_seen": ""
- },
- {
-  "company": "IBM",
-  "title": "Software Developer Intern - 2027",
-  "location": "Markham, CA",
-  "term_raw": "",
-  "url": "https://careers.ibm.com/careers/JobDetail?jobId=140606",
-  "posted": "2026-12-07",
   "source": "Career sites",
   "origin": "IBM",
   "reopened": "",
@@ -2156,20 +2268,6 @@
   "last_seen": "2026-11-29"
  },
  {
-  "company": "Kinaxis",
-  "title": "Intern Full Stack Developer (C#)",
-  "location": "Ottawa, Canada",
-  "term_raw": "January 2027, 12 months",
-  "url": "https://kinaxis.jibeapply.com/jobs/35343",
-  "posted": "2026-11-20",
-  "source": "Career sites",
-  "origin": "Kinaxis",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, SQL, ML/AI, cloud/DevOps, Linux/OS, software practice, data science, tech competencies",
-  "last_seen": ""
- },
- {
   "company": "L3Harris",
   "title": "Embedded Software Engineering Intern",
   "location": "Ottawa, ON, Canada",
@@ -2223,7 +2321,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, ML frameworks, ML/AI",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Magnet Forensics",
@@ -2237,6 +2335,20 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, C/C++, JavaScript, data engineering, software practice, tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Manulife Financial",
+  "title": "2027 Co-op - Actuarial (All work-terms) Montreal",
+  "location": "Montreal, Quebec",
+  "term_raw": "",
+  "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Montreal-Quebec/Actuarial-Co-op-Program-2027-Montreal_JR26080424",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "Manulife Financial",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
  },
  {
@@ -2310,6 +2422,20 @@
   "last_seen": ""
  },
  {
+  "company": "Manulife Financial",
+  "title": "Technology Risk Metrics – Analytics & Insights Co-op/Intern",
+  "location": "Toronto, Ontario",
+  "term_raw": "",
+  "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Toronto-Ontario/Technology-Risk-Metrics---Analytics---Insights-Co-op-Intern_JR26100761",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "Manulife Financial",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, SQL, security, BI tools",
+  "last_seen": ""
+ },
+ {
   "company": "Marvell",
   "title": "Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op",
   "location": "CA-ON - Ottawa, Canada",
@@ -2335,7 +2461,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, data engineering",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Marvell",
@@ -2409,6 +2535,20 @@
  },
  {
   "company": "Microsoft",
+  "title": "Stagiaire en opérations critiques Centre de données / Critical Environment Ops INTERN Data Center",
+  "location": "Canada, Québec, Quebec City",
+  "term_raw": "6 months",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557021518",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "Microsoft",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "cloud/DevOps",
+  "last_seen": ""
+ },
+ {
+  "company": "Microsoft",
   "title": "Stagiaire en recherche - apprentissage automatique; Research Intern - Machine Learning",
   "location": "Canada, Québec, Montreal",
   "term_raw": "",
@@ -2447,7 +2587,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, SQL, software practice, quant/stats, BI tools, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Morgan Stanley Campus",
@@ -2461,7 +2601,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, C/C++, other languages, ML/AI, data engineering, Linux/OS, software practice, security, scripting/automation, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Motorola Solutions",
@@ -2489,7 +2629,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, other languages, ML/AI, software practice, embedded/firmware, quant/stats, data science",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "NVIDIA",
@@ -2545,7 +2685,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, other languages, ML/AI, Linux/OS, software practice, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "NVIDIA",
@@ -2573,7 +2713,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, ML/AI, Linux/OS, software practice",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "NVIDIA",
@@ -2615,7 +2755,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, other languages, ML frameworks, ML/AI, cloud/DevOps, Linux/OS, software practice, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Nokia",
@@ -2632,6 +2772,20 @@
   "last_seen": ""
  },
  {
+  "company": "Nokia",
+  "title": "Technical Documentation Writer Summer Intern",
+  "location": "United States; Canada",
+  "term_raw": "2 months",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42523",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "Nokia",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
   "company": "Opmobility",
   "title": "INTERNSHIP - Artificial Intelligence Engineer (M/F)",
   "location": "Sainte Julie-France, FR",
@@ -2644,34 +2798,6 @@
   "tech": "yes",
   "tech_reason": "Python, software practice, tech competencies",
   "last_seen": "2026-12-07"
- },
- {
-  "company": "Qualcomm",
-  "title": "FY27 Intern - AI Software Engineering Co-op  - Canada (4 months)",
-  "location": "Toronto, Ontario, Canada",
-  "term_raw": "4 months",
-  "url": "https://careers.qualcomm.com/careers/job/446721862429",
-  "posted": "2026-11-03",
-  "source": "Career sites",
-  "origin": "Qualcomm",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, SQL, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, embedded/firmware, tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Qualcomm",
-  "title": "FY27 Intern - AI Software Systems Co-op - Canada (4 months)",
-  "location": "Toronto, Ontario, Canada",
-  "term_raw": "4 months",
-  "url": "https://careers.qualcomm.com/careers/job/446721862430",
-  "posted": "2026-11-03",
-  "source": "Career sites",
-  "origin": "Qualcomm",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, SQL, JavaScript, ML/AI, cloud/DevOps, Linux/OS, software practice, embedded/firmware, tech competencies",
-  "last_seen": ""
  },
  {
   "company": "Qualcomm",
@@ -2713,7 +2839,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, ML/AI, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Qualcomm",
@@ -2769,20 +2895,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, ML/AI, cloud/DevOps, Linux/OS, software practice, scripting/automation, embedded/firmware, tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Qualcomm",
-  "title": "FY27 Intern - Camera Design Engineering Internship - Canada (12 or 16 months)",
-  "location": "Vancouver, British Columbia, Canada",
-  "term_raw": "16 months",
-  "url": "https://careers.qualcomm.com/careers/job/446721829439",
-  "posted": "2026-10-28",
-  "source": "Career sites",
-  "origin": "Qualcomm",
-  "reopened": "",
-  "tech": "chip",
-  "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC",
   "last_seen": ""
  },
  {
@@ -2895,7 +3007,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, Linux/OS, software practice, scripting/automation, embedded/firmware, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Qualcomm",
@@ -3021,7 +3133,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, data engineering, Linux/OS, software practice, scripting/automation, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -3035,7 +3147,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, ML/AI, data engineering, cloud/DevOps, Linux/OS, data science",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Roblox",
@@ -3067,6 +3179,20 @@
  },
  {
   "company": "Royal Bank of Canada",
+  "title": "2027 Capital Markets, Global Credit Summer Analyst (4 Months)",
+  "location": "TORONTO, Ontario, Canada",
+  "term_raw": "",
+  "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Credit-Summer-Analyst--4-Months-_R-0000193530",
+  "posted": "2026-11-25",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "tech competencies",
+  "last_seen": ""
+ },
+ {
+  "company": "Royal Bank of Canada",
   "title": "2027 Capital Markets, Global Energy Investment Banking Summer Analyst (4 Months, Engineering & Geoscience)",
   "location": "CALGARY, Alberta, Canada",
   "term_raw": "May 2027",
@@ -3091,6 +3217,20 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "2027 PH&N Institutional, Summer Data Team Co-Op (4 months)",
+  "location": "VANCOUVER, British Columbia, Canada",
+  "term_raw": "",
+  "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267",
+  "posted": "2026-12-07",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python, SQL, BI tools",
   "last_seen": ""
  },
  {
@@ -3141,20 +3281,6 @@
   "location": "KELOWNA, British Columbia, Canada",
   "term_raw": "",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/KELOWNA-British-Columbia-Canada/Administrative-Assistant-Tax-Season-Student_R-0000194173-1",
-  "posted": "2026-12-07",
-  "source": "Career sites",
-  "origin": "Royal Bank of Canada",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Royal Bank of Canada",
-  "title": "Client Advisor Intern",
-  "location": "BRANTFORD, Ontario, Canada",
-  "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BRANTFORD-Ontario-Canada/Client-Advisor-Intern_R-0000194245",
   "posted": "2026-12-07",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
@@ -3222,10 +3348,24 @@
  {
   "company": "Royal Bank of Canada",
   "title": "Client Advisor Intern",
-  "location": "BRANTFORD, Ontario, Canada",
+  "location": "1444 BOUL TALBOT:SAGUENAY, Canada",
   "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BRANTFORD-Ontario-Canada/Client-Advisor-Intern_R-0000193241",
-  "posted": "2026-11-24",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/1444-BOUL-TALBOTSAGUENAY/Client-Advisor-Intern_R-0000192059-1",
+  "posted": "2026-11-18",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "Reposted Nov 18 (first posted Nov 4)",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Client Advisor Intern",
+  "location": "BRAMPTON, Ontario, Canada",
+  "term_raw": "",
+  "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePosting/job/BRAMPTON-Ontario-Canada/Client-Advisor-Intern_R-0000194403",
+  "posted": "2026-12-08",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
@@ -3236,13 +3376,13 @@
  {
   "company": "Royal Bank of Canada",
   "title": "Client Advisor Intern",
-  "location": "1444 BOUL TALBOT:SAGUENAY, Canada",
+  "location": "BRAMALEA CITY CENTREL, 25 PEEL CENTRE DR:BRAMPTON, Canada",
   "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/1444-BOUL-TALBOTSAGUENAY/Client-Advisor-Intern_R-0000192059-1",
-  "posted": "2026-11-18",
+  "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePosting/job/BRAMALEA-CITY-CENTREL-25-PEEL-CENTRE-DRBRAMPTON/Client-Advisor-Intern_R-0000194401",
+  "posted": "2026-12-07",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
-  "reopened": "Reposted Nov 18 (first posted Nov 4)",
+  "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
@@ -3257,6 +3397,34 @@
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Financial Planner Relationship Intern",
+  "location": "MONTRÉAL, Quebec, Canada",
+  "term_raw": "",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MONTRAL-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000192909-2",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "Reopened Dec 8 (first posted Nov 17)",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Financial Planner Relationship Intern",
+  "location": "GATINEAU, Quebec, Canada",
+  "term_raw": "",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/GATINEAU-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000190805-1",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "Reopened Dec 8 (first posted Oct 20)",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
@@ -3333,6 +3501,20 @@
  },
  {
   "company": "Royal Bank of Canada",
+  "title": "RBC T&O Student Quest (Co-op)",
+  "location": "TORONTO, Ontario, Canada; MISSISSAUGA, Ontario, Canada",
+  "term_raw": "",
+  "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/RBC-T-O-Student-Quest--Co-op-_R-0000183270-1",
+  "posted": "2026-12-01",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "tech department",
+  "last_seen": ""
+ },
+ {
+  "company": "Royal Bank of Canada",
   "title": "Relationship Manager Commercial Markets  Intern",
   "location": "CAPE BRETON, Nova Scotia, Canada",
   "term_raw": "",
@@ -3352,6 +3534,20 @@
   "term_raw": "10 months",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Relationship-Manager-Intern--Commercial-Financial-Services_R-0000187724-1",
   "posted": "2026-09-14",
+  "source": "Career sites",
+  "origin": "Royal Bank of Canada",
+  "reopened": "",
+  "tech": "no",
+  "tech_reason": "no programming skills or CS degree named",
+  "last_seen": ""
+ },
+ {
+  "company": "Royal Bank of Canada",
+  "title": "Summer 2027, Personal Banking- Client Advisor Student Intern, Greater Toronto Region",
+  "location": "TORONTO, Ontario, Canada",
+  "term_raw": "4 months",
+  "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern--Greater-Toronto-Region_R-0000194026",
+  "posted": "2026-12-08",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
@@ -3553,7 +3749,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Linux/OS",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Sapitbusinesssysteme",
@@ -3724,6 +3920,20 @@
   "last_seen": "2026-12-08"
  },
  {
+  "company": "Scotiabank",
+  "title": "Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027",
+  "location": "Toronto, ON, CA",
+  "term_raw": "May 2027",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/",
+  "posted": "2026-12-08",
+  "source": "Career sites",
+  "origin": "Scotiabank",
+  "reopened": "",
+  "tech": "yes",
+  "tech_reason": "CS degree, Python, Java, C/C++, quant/stats, tech competencies",
+  "last_seen": ""
+ },
+ {
   "company": "Soti",
   "title": "Software Developer Intern (May 2027 12 Months)",
   "location": "Mississauga, Canada – Meadowvale Office (HQ)",
@@ -3743,13 +3953,13 @@
   "location": "Mississauga, Canada – Meadowvale Office (HQ)",
   "term_raw": "",
   "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
-  "posted": "2026-12-02",
+  "posted": "2026-12-07",
   "source": "Foorilla",
   "origin": "Foorilla",
   "reopened": "",
   "tech": "yes",
   "tech_reason": "SQL, JavaScript, software practice, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Soti",
@@ -3892,6 +4102,20 @@
   "last_seen": ""
  },
  {
+  "company": "Sun Life",
+  "title": "Student, Office of the President (Summer 2027)",
+  "location": "Toronto, Ontario",
+  "term_raw": "May 2027",
+  "url": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Toronto-Ontario/Student--Office-of-the-President--Summer-2027-_JR00129685",
+  "posted": "2026-12-07",
+  "source": "Career sites",
+  "origin": "Sun Life",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "Python",
+  "last_seen": ""
+ },
+ {
   "company": "Super.com",
   "title": "Data Engineering Intern",
   "location": "Canada",
@@ -3917,7 +4141,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Synopsys",
@@ -3931,7 +4155,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Synopsys",
@@ -3976,20 +4200,6 @@
   "last_seen": ""
  },
  {
-  "company": "TD Bank",
-  "title": "Commercial Banking Intern / Co-Op",
-  "location": "Hamilton, Ontario",
-  "term_raw": "16 months",
-  "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Hamilton-Ontario/Commercial-Banking-Intern---Co-Op_R_1504315",
-  "posted": "2026-12-07",
-  "source": "Career sites",
-  "origin": "TD Bank",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "tech competencies",
-  "last_seen": ""
- },
- {
   "company": "TMX Group",
   "title": "AI Engineering Intern",
   "location": "Toronto - 100 Adelaide St W, …",
@@ -4001,7 +4211,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "TMX Group",
@@ -4169,7 +4379,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "software practice, security, scripting/automation, BI tools, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "TMX Group",
@@ -4197,7 +4407,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, JavaScript, ML/AI, cloud/DevOps, software practice, scripting/automation, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "TMX Group",
@@ -4267,7 +4477,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, ML/AI, software practice, data science, BI tools",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Unknown company",
@@ -4296,6 +4506,20 @@
   "tech": "unsure",
   "tech_reason": "security",
   "last_seen": "2026-12-04"
+ },
+ {
+  "company": "Unknown company",
+  "title": "Automation engineer - Global Technical Support Intern",
+  "location": "Canada- Ottawa- 5050 Innovation- Bldg A",
+  "term_raw": "",
+  "url": "https://foorilla.com/hiring/jobs/automation-engineer-global-technical-support-intern-canada-ottawa-5050-innovation-bldg-a-4212995/",
+  "posted": "2026-11-26",
+  "source": "Foorilla",
+  "origin": "Foorilla",
+  "reopened": "",
+  "tech": "unsure",
+  "tech_reason": "no posting text",
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Unknown company",
@@ -4393,7 +4617,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, ML/AI, cloud/DevOps, software practice, data science, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "company": "Workday",
@@ -4407,6 +4631,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, C/C++, SQL, JavaScript, other languages, cloud/DevOps, software practice, tech competencies",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  }
 ]
