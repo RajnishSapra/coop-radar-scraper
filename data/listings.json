@@ -995,20 +995,6 @@
  },
  {
   "company": "Bank of Montreal",
-  "title": "Planning and Forecasting Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Planning-and-Forecasting-Analyst--Summer-2027--Co-op-Internship----4-Months_R260034079",
-  "posted": "2026-12-11",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
   "title": "Private Wealth Administrative Assistant - Calgary, Summer 2027 (Co-op/Internship) - 4 months",
   "location": "Calgary, AB, CAN",
   "term_raw": "",
@@ -1638,20 +1624,6 @@
   "last_seen": "2026-11-29"
  },
  {
-  "company": "Cisco",
-  "title": "Software Developer Embedded Systems I (Co-op) - Canada",
-  "location": "Kanata, Ontario, Canada; Saint-Laurent, Quebec, Canada; Calgary, Alberta, Canada; Toronto, Ontario, Canada; Montreal, Quebec, Canada; Ottawa, Ontario, Canada",
-  "term_raw": "",
-  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111",
-  "posted": "2026-12-08",
-  "source": "Career sites",
-  "origin": "Cisco",
-  "reopened": "Reopened Dec 4 (first posted Nov 6)",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, cloud/DevOps, Linux/OS, software practice, scripting/automation, embedded/firmware, networking, tech competencies",
-  "last_seen": ""
- },
- {
   "company": "City of Ontario",
   "title": "Administrative Intern - Fire Technology",
   "location": "Ontario",
@@ -1850,9 +1822,9 @@
  {
   "company": "Google",
   "title": "Student Researcher, BS/MS, Winter-Summer 2027",
-  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
+  "location": "Montreal, QC, Canada",
   "term_raw": "January - August 2027",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/114416552819729094-student-researcher-bsms-wintersummer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/104405499448828614-student-researcher-bsms-wintersummer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -1864,9 +1836,9 @@
  {
   "company": "Google",
   "title": "Student Researcher, BS/MS, Winter-Summer 2027",
-  "location": "Montreal, QC, Canada",
+  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
   "term_raw": "January - August 2027",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/104405499448828614-student-researcher-bsms-wintersummer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/114416552819729094-student-researcher-bsms-wintersummer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
