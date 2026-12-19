@@ -1,101 +1,115 @@
 {
- "run_at": "2026-12-18T02:22:01+00:00",
- "seconds": 623,
- "listings": 604,
- "postings_with_text": 1219,
+ "run_at": "2026-12-19T02:22:01+00:00",
+ "seconds": 305,
+ "listings": 611,
+ "postings_with_text": 1224,
  "carried_over_from_last_run": [
   "AMD",
   "Kinaxis"
  ],
- "foorilla_kept_from_earlier_runs": 67,
+ "foorilla_kept_from_earlier_runs": 62,
  "foorilla_link_check": {
-  "earlier_rows": 139,
-  "now_read_directly": 32,
-  "link_open": 31,
-  "link_gone": 11,
-  "link_not_checkable": 65,
-  "expired_after_14_days": 29,
-  "kept": 67
+  "earlier_rows": 67,
+  "now_read_directly": 0,
+  "link_open": 30,
+  "link_gone": 0,
+  "link_not_checkable": 37,
+  "expired_after_14_days": 5,
+  "kept": 62
  },
  "dry_run": false,
- "reopened_this_run": [],
+ "reopened_this_run": [
+  {
+   "company": "Ryan",
+   "title": "Summer 2027 Intern, Business Solutions",
+   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Mississauga/Summer-2027-Intern--Business-Solutions_R0020837-1",
+   "label": "Reposted Dec 18 (first posted Dec 4)"
+  },
+  {
+   "company": "Ryan",
+   "title": "Summer 2027 Intern, Government Grants",
+   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Mississauga/Summer-2027-Intern--Government-Grants_R0020840-1",
+   "label": "Reposted Dec 18 (first posted Dec 4)"
+  }
+ ],
  "sources": [
   {
    "source": "Royal Bank of Canada",
    "platform": "workday",
    "ok": true,
-   "rows": 153,
-   "seconds": 257.4,
+   "rows": 157,
+   "seconds": 260.2,
    "notes": [
-    "RBCGLOBAL1: 78 intern titles, 73 possibly in Canada, up to 510 search results past the first 400 not read",
-    "RBCEARLYTALENT1: 120 intern titles, 111 possibly in Canada",
-    "ExternalPrivatePostingStudents: 43 intern titles, 35 possibly in Canada",
-    "ExternalPrivatePosting: 3 intern titles, 3 possibly in Canada"
+    "RBCGLOBAL1: 80 intern titles, 76 possibly in Canada, up to 512 search results past the first 400 not read",
+    "RBCEARLYTALENT1: 123 intern titles, 114 possibly in Canada",
+    "ExternalPrivatePostingStudents: 41 intern titles, 34 possibly in Canada",
+    "ExternalPrivatePosting: 2 intern titles, 2 possibly in Canada"
    ],
    "origin": "Royal Bank of Canada",
    "boards": [
     {
      "board": "RBCGLOBAL1",
-     "rows": 69,
+     "rows": 73,
      "dropped": {
-      "not an intern title": 516,
-      "location outside Canada (search list)": 5,
-      "location outside Canada (posting page)": 4
+      "not an intern title": 511,
+      "location outside Canada (search list)": 4,
+      "location outside Canada (posting page)": 3
      },
-     "dropped_total": 525,
-     "postings_found": 594,
+     "dropped_total": 518,
+     "postings_found": 591,
      "search_results": {
-      "intern": 373,
-      "co-op": 910,
-      "student": 73
+      "intern": 378,
+      "co-op": 912,
+      "student": 72
      }
     },
     {
      "board": "RBCEARLYTALENT1",
-     "rows": 67,
+     "rows": 69,
      "dropped": {
       "not an intern title": 45,
       "location outside Canada (search list)": 9,
-      "location outside Canada (posting page)": 3,
-      "same posting already kept from another board or link": 41
+      "location outside Canada (posting page)": 2,
+      "same posting already kept from another board or link": 43
      },
-     "dropped_total": 98,
-     "postings_found": 165,
+     "dropped_total": 99,
+     "postings_found": 168,
      "search_results": {
-      "intern": 164,
-      "co-op": 165,
-      "student": 155
+      "intern": 167,
+      "co-op": 168,
+      "student": 158
      }
     },
     {
      "board": "ExternalPrivatePostingStudents",
      "rows": 14,
      "dropped": {
-      "not an intern title": 32,
-      "location outside Canada (search list)": 8,
-      "location outside Canada (posting page)": 2,
+      "not an intern title": 36,
+      "location outside Canada (search list)": 7,
+      "location outside Canada (posting page)": 1,
       "same posting already kept from another board or link": 19
      },
-     "dropped_total": 61,
-     "postings_found": 75,
+     "dropped_total": 63,
+     "postings_found": 77,
      "search_results": {
-      "intern": 74,
-      "co-op": 75,
-      "student": 71
+      "intern": 76,
+      "co-op": 77,
+      "student": 73
      }
     },
     {
      "board": "ExternalPrivatePosting",
-     "rows": 3,
+     "rows": 1,
      "dropped": {
-      "not an intern title": 128
+      "not an intern title": 134,
+      "same posting already kept from another board or link": 1
      },
-     "dropped_total": 128,
-     "postings_found": 131,
+     "dropped_total": 135,
+     "postings_found": 136,
      "search_results": {
       "intern": 77,
-      "co-op": 131,
-      "student": 0
+      "co-op": 136,
+      "student": 1
      }
     }
    ]
@@ -104,26 +118,26 @@
    "source": "TD Bank",
    "platform": "workday",
    "ok": true,
-   "rows": 10,
-   "seconds": 74.6,
+   "rows": 11,
+   "seconds": 73.7,
    "notes": [
-    "TD_Bank_Careers: 20 intern titles, 19 possibly in Canada, up to 1600 search results past the first 400 not read"
+    "TD_Bank_Careers: 21 intern titles, 20 possibly in Canada, up to 1493 search results past the first 400 not read"
    ],
    "origin": "TD Bank",
    "boards": [
     {
      "board": "TD_Bank_Careers",
-     "rows": 10,
+     "rows": 11,
      "dropped": {
-      "not an intern title": 707,
+      "not an intern title": 705,
       "location outside Canada (search list)": 1,
       "location outside Canada (posting page)": 9
      },
-     "dropped_total": 717,
-     "postings_found": 727,
+     "dropped_total": 715,
+     "postings_found": 726,
      "search_results": {
-      "intern": 1729,
-      "co-op": 2000,
+      "intern": 1627,
+      "co-op": 1893,
       "student": 10
      }
     }
@@ -133,16 +147,16 @@
    "source": "Scotiabank",
    "platform": "csb",
    "ok": true,
-   "rows": 45,
-   "seconds": 65.1,
+   "rows": 44,
+   "seconds": 64.8,
    "notes": [
-    "299 search results, 54 intern titles"
+    "323 search results, 53 intern titles"
    ],
    "origin": "Scotiabank",
    "boards": [
     {
      "board": "Scotiabank",
-     "rows": 45,
+     "rows": 44,
      "dropped": {
       "location outside Canada (final check)": 9
      },
@@ -154,11 +168,11 @@
    "source": "Bank of Montreal",
    "platform": "workday",
    "ok": true,
-   "rows": 66,
-   "seconds": 144.4,
+   "rows": 68,
+   "seconds": 147.7,
    "notes": [
-    "External: 3 intern titles, 3 possibly in Canada, up to 620 search results past the first 400 not read",
-    "Privileged: 74 intern titles, 65 possibly in Canada",
+    "External: 3 intern titles, 3 possibly in Canada, up to 609 search results past the first 400 not read",
+    "Privileged: 76 intern titles, 67 possibly in Canada",
     "campus: 24 intern titles, 8 possibly in Canada"
    ],
    "origin": "Bank of Montreal",
@@ -167,30 +181,30 @@
      "board": "External",
      "rows": 3,
      "dropped": {
-      "not an intern title": 585
+      "not an intern title": 590
      },
-     "dropped_total": 585,
-     "postings_found": 588,
+     "dropped_total": 590,
+     "postings_found": 593,
      "search_results": {
-      "intern": 576,
-      "co-op": 1020,
+      "intern": 570,
+      "co-op": 1009,
       "student": 9
      }
     },
     {
      "board": "Privileged",
-     "rows": 63,
+     "rows": 65,
      "dropped": {
-      "not an intern title": 41,
+      "not an intern title": 40,
       "location outside Canada (search list)": 9,
       "location outside Canada (posting page)": 2
      },
-     "dropped_total": 52,
-     "postings_found": 115,
+     "dropped_total": 51,
+     "postings_found": 116,
      "search_results": {
       "intern": 104,
-      "co-op": 115,
-      "student": 35
+      "co-op": 116,
+      "student": 36
      }
     },
     {
@@ -217,10 +231,10 @@
    "platform": "workday",
    "ok": true,
    "rows": 1,
-   "seconds": 45.1,
+   "seconds": 46.7,
    "notes": [
-    "search: 4 intern titles, 1 possibly in Canada, up to 284 search results past the first 400 not read",
-    "campus: 4 intern titles, 1 possibly in Canada"
+    "search: 9 intern titles, 1 possibly in Canada, up to 265 search results past the first 400 not read",
+    "campus: 8 intern titles, 1 possibly in Canada"
    ],
    "origin": "CIBC",
    "boards": [
@@ -228,31 +242,31 @@
      "board": "search",
      "rows": 1,
      "dropped": {
-      "not an intern title": 439,
-      "location outside Canada (search list)": 3
+      "not an intern title": 440,
+      "location outside Canada (search list)": 8
      },
-     "dropped_total": 442,
-     "postings_found": 443,
+     "dropped_total": 448,
+     "postings_found": 449,
      "search_results": {
-      "intern": 236,
-      "co-op": 684,
-      "student": 6
+      "intern": 244,
+      "co-op": 665,
+      "student": 11
      }
     },
     {
      "board": "campus",
      "rows": 0,
      "dropped": {
-      "not an intern title": 8,
-      "location outside Canada (search list)": 3,
+      "not an intern title": 11,
+      "location outside Canada (search list)": 7,
       "same posting already kept from another board or link": 1
      },
-     "dropped_total": 12,
-     "postings_found": 12,
+     "dropped_total": 19,
+     "postings_found": 19,
      "search_results": {
-      "intern": 5,
-      "co-op": 12,
-      "student": 9
+      "intern": 10,
+      "co-op": 19,
+      "student": 15
      }
     }
    ]
@@ -261,43 +275,43 @@
    "source": "Manulife Financial",
    "platform": "workday",
    "ok": true,
-   "rows": 8,
-   "seconds": 69.2,
+   "rows": 5,
+   "seconds": 65.4,
    "notes": [
-    "MFCJH_Jobs: 26 intern titles, 10 possibly in Canada, up to 216 search results past the first 400 not read",
+    "MFCJH_Jobs: 23 intern titles, 6 possibly in Canada, up to 200 search results past the first 400 not read",
     "MFCJH_AdminJobs: 12 intern titles, 5 possibly in Canada"
    ],
    "origin": "Manulife Financial",
    "boards": [
     {
      "board": "MFCJH_Jobs",
-     "rows": 6,
+     "rows": 3,
      "dropped": {
-      "not an intern title": 500,
-      "location outside Canada (search list)": 16,
-      "location outside Canada (posting page)": 4
+      "not an intern title": 498,
+      "location outside Canada (search list)": 17,
+      "location outside Canada (posting page)": 3
      },
-     "dropped_total": 520,
-     "postings_found": 526,
+     "dropped_total": 518,
+     "postings_found": 521,
      "search_results": {
-      "intern": 616,
-      "co-op": 616,
-      "student": 14
+      "intern": 600,
+      "co-op": 600,
+      "student": 13
      }
     },
     {
      "board": "MFCJH_AdminJobs",
      "rows": 2,
      "dropped": {
-      "not an intern title": 39,
+      "not an intern title": 38,
       "location outside Canada (search list)": 7,
       "location outside Canada (posting page)": 3
      },
-     "dropped_total": 49,
-     "postings_found": 51,
+     "dropped_total": 48,
+     "postings_found": 50,
      "search_results": {
-      "intern": 51,
-      "co-op": 51,
+      "intern": 50,
+      "co-op": 50,
       "student": 7
      }
     }
@@ -308,10 +322,10 @@
    "platform": "workday",
    "ok": true,
    "rows": 8,
-   "seconds": 36.8,
+   "seconds": 34.3,
    "notes": [
-    "Experienced-Jobs: 10 intern titles, 7 possibly in Canada",
-    "Campus: 3 intern titles, 3 possibly in Canada"
+    "Experienced-Jobs: 10 intern titles, 6 possibly in Canada",
+    "Campus: 2 intern titles, 2 possibly in Canada"
    ],
    "origin": "Sun Life",
    "boards": [
@@ -319,30 +333,27 @@
      "board": "Experienced-Jobs",
      "rows": 6,
      "dropped": {
-      "not an intern title": 254,
-      "location outside Canada (search list)": 3,
-      "location outside Canada (posting page)": 1
+      "not an intern title": 255,
+      "location outside Canada (search list)": 4
      },
-     "dropped_total": 258,
-     "postings_found": 264,
+     "dropped_total": 259,
+     "postings_found": 265,
      "search_results": {
-      "intern": 126,
-      "co-op": 264,
-      "student": 4
+      "intern": 128,
+      "co-op": 265,
+      "student": 3
      }
     },
     {
      "board": "Campus",
      "rows": 2,
-     "dropped": {
-      "location outside Canada (posting page)": 1
-     },
-     "dropped_total": 1,
-     "postings_found": 3,
+     "dropped": {},
+     "dropped_total": 0,
+     "postings_found": 2,
      "search_results": {
       "intern": 0,
-      "co-op": 3,
-      "student": 3
+      "co-op": 2,
+      "student": 2
      }
     }
    ]
@@ -352,7 +363,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 2,
-   "seconds": 19.1,
+   "seconds": 19.3,
    "notes": [
     "intactfc: 4 intern titles, 2 possibly in Canada"
    ],
@@ -362,14 +373,14 @@
      "board": "intactfc",
      "rows": 2,
      "dropped": {
-      "not an intern title": 140,
+      "not an intern title": 147,
       "location outside Canada (search list)": 2
      },
-     "dropped_total": 142,
-     "postings_found": 144,
+     "dropped_total": 149,
+     "postings_found": 151,
      "search_results": {
-      "intern": 144,
-      "co-op": 144,
+      "intern": 151,
+      "co-op": 151,
       "student": 3
      }
     }
@@ -380,7 +391,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 2,
-   "seconds": 5.5,
+   "seconds": 5.2,
    "notes": [
     "cppinvestments: 2 intern titles, 2 possibly in Canada"
    ],
@@ -390,13 +401,13 @@
      "board": "cppinvestments",
      "rows": 2,
      "dropped": {
-      "not an intern title": 36
+      "not an intern title": 32
      },
-     "dropped_total": 36,
-     "postings_found": 38,
+     "dropped_total": 32,
+     "postings_found": 34,
      "search_results": {
-      "intern": 14,
-      "co-op": 38,
+      "intern": 13,
+      "co-op": 34,
       "student": 2
      }
     }
@@ -407,7 +418,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 5.7,
+   "seconds": 5.5,
    "notes": [
     "OntarioTeachers_Careers: 0 intern titles, 0 possibly in Canada"
    ],
@@ -417,13 +428,13 @@
      "board": "OntarioTeachers_Careers",
      "rows": 0,
      "dropped": {
-      "not an intern title": 27
+      "not an intern title": 26
      },
-     "dropped_total": 27,
-     "postings_found": 27,
+     "dropped_total": 26,
+     "postings_found": 26,
      "search_results": {
-      "intern": 24,
-      "co-op": 27,
+      "intern": 23,
+      "co-op": 26,
       "student": 1
      }
     }
@@ -434,7 +445,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 3.0,
+   "seconds": 3.1,
    "notes": [
     "BCI_Careers: 0 intern titles, 0 possibly in Canada"
    ],
@@ -460,14 +471,14 @@
    "source": "Microsoft",
    "platform": "eightfold",
    "ok": true,
-   "rows": 6,
-   "seconds": 48.8,
+   "rows": 5,
+   "seconds": 5.8,
    "notes": [],
    "origin": "Microsoft",
    "boards": [
     {
      "board": "Microsoft",
-     "rows": 6,
+     "rows": 5,
      "dropped": {},
      "dropped_total": 0
     }
@@ -477,14 +488,14 @@
    "source": "Amazon",
    "platform": "amazon",
    "ok": true,
-   "rows": 11,
-   "seconds": 2.5,
+   "rows": 9,
+   "seconds": 2.2,
    "notes": [],
    "origin": "Amazon",
    "boards": [
     {
      "board": "Amazon",
-     "rows": 11,
+     "rows": 9,
      "dropped": {},
      "dropped_total": 0
     }
@@ -494,14 +505,14 @@
    "source": "Apple",
    "platform": "apple",
    "ok": true,
-   "rows": 2,
-   "seconds": 5.6,
+   "rows": 0,
+   "seconds": 2.0,
    "notes": [],
    "origin": "Apple",
    "boards": [
     {
      "board": "Apple",
-     "rows": 2,
+     "rows": 0,
      "dropped": {},
      "dropped_total": 0
     }
@@ -511,18 +522,18 @@
    "source": "IBM",
    "platform": "ibm",
    "ok": true,
-   "rows": 1,
-   "seconds": 45.8,
+   "rows": 21,
+   "seconds": 31.9,
    "notes": [],
    "origin": "IBM",
    "boards": [
     {
      "board": "IBM",
-     "rows": 1,
+     "rows": 21,
      "dropped": {
-      "location outside Canada (final check)": 1
+      "location outside Canada (final check)": 12
      },
-     "dropped_total": 1
+     "dropped_total": 12
     }
    ]
   },
@@ -531,9 +542,9 @@
    "platform": "workday",
    "ok": true,
    "rows": 3,
-   "seconds": 61.7,
+   "seconds": 63.9,
    "notes": [
-    "External: 50 intern titles, 7 possibly in Canada, up to 401 search results past the first 400 not read"
+    "External: 49 intern titles, 7 possibly in Canada, up to 401 search results past the first 400 not read"
    ],
    "origin": "Intel",
    "boards": [
@@ -541,16 +552,16 @@
      "board": "External",
      "rows": 3,
      "dropped": {
-      "not an intern title": 554,
-      "location outside Canada (search list)": 43,
+      "not an intern title": 558,
+      "location outside Canada (search list)": 42,
       "location outside Canada (posting page)": 4
      },
-     "dropped_total": 601,
-     "postings_found": 604,
+     "dropped_total": 604,
+     "postings_found": 607,
      "search_results": {
-      "intern": 468,
+      "intern": 470,
       "co-op": 801,
-      "student": 34
+      "student": 33
      }
     }
    ]
@@ -559,10 +570,10 @@
    "source": "AMD",
    "platform": "jibe",
    "ok": false,
-   "error": "AMD: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C03941B750>, 'Connection to careers.amd.com timed out. (connect timeout=25)'))",
-   "trace": " internship\\radar_scraper.py\", line 966, in run_source\n    READERS[platform](src, **b)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 618, in read_jibe\n    src.get(f\"{base}{jobs_path}\")                 # sets the session cookie the API expects\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 307, in get\n    return self._call(self.s.get, url, **kw)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C03941B750>, 'Connection to careers.amd.com timed out. (connect timeout=25)'))\n",
+   "error": "AMD: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001686A2AB9D0>, 'Connection to careers.amd.com timed out. (connect timeout=25)'))",
+   "trace": " internship\\radar_scraper.py\", line 966, in run_source\n    READERS[platform](src, **b)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 618, in read_jibe\n    src.get(f\"{base}{jobs_path}\")                 # sets the session cookie the API expects\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 307, in get\n    return self._call(self.s.get, url, **kw)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001686A2AB9D0>, 'Connection to careers.amd.com timed out. (connect timeout=25)'))\n",
    "rows": 0,
-   "seconds": 63.7,
+   "seconds": 63.5,
    "notes": [],
    "origin": "AMD",
    "boards": [
@@ -571,7 +582,7 @@
      "rows": 0,
      "dropped": {},
      "dropped_total": 0,
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C03941B750>, 'Connection to careers.amd.com timed out. (connect timeout=25)'))"
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001686A2AB9D0>, 'Connection to careers.amd.com timed out. (connect timeout=25)'))"
     }
    ]
   },
@@ -580,9 +591,9 @@
    "platform": "workday",
    "ok": true,
    "rows": 4,
-   "seconds": 120.3,
+   "seconds": 110.1,
    "notes": [
-    "NVIDIAExternalCareerSite: 244 intern titles, 60 possibly in Canada, up to 1600 search results past the first 400 not read"
+    "NVIDIAExternalCareerSite: 244 intern titles, 61 possibly in Canada, up to 1600 search results past the first 400 not read"
    ],
    "origin": "NVIDIA",
    "boards": [
@@ -590,14 +601,14 @@
      "board": "NVIDIAExternalCareerSite",
      "rows": 4,
      "dropped": {
-      "not an intern title": 486,
-      "location outside Canada (search list)": 184,
-      "location outside Canada (posting page)": 56
+      "not an intern title": 487,
+      "location outside Canada (search list)": 183,
+      "location outside Canada (posting page)": 57
      },
-     "dropped_total": 726,
-     "postings_found": 730,
+     "dropped_total": 727,
+     "postings_found": 731,
      "search_results": {
-      "intern": 1129,
+      "intern": 1136,
       "co-op": 2000,
       "student": 42
      }
@@ -609,7 +620,7 @@
    "platform": "eightfold",
    "ok": true,
    "rows": 16,
-   "seconds": 182.2,
+   "seconds": 13.1,
    "notes": [],
    "origin": "Qualcomm",
    "boards": [
@@ -626,9 +637,9 @@
    "platform": "workday",
    "ok": true,
    "rows": 1,
-   "seconds": 41.3,
+   "seconds": 40.8,
    "notes": [
-    "Cisco_Careers: 15 intern titles, 8 possibly in Canada, up to 1029 search results past the first 400 not read"
+    "Cisco_Careers: 11 intern titles, 7 possibly in Canada, up to 967 search results past the first 400 not read"
    ],
    "origin": "Cisco",
    "boards": [
@@ -636,15 +647,16 @@
      "board": "Cisco_Careers",
      "rows": 1,
      "dropped": {
-      "not an intern title": 649,
-      "location outside Canada (search list)": 7,
-      "location outside Canada (posting page)": 7
+      "not an intern title": 660,
+      "search entry without a posting link": 1,
+      "location outside Canada (search list)": 4,
+      "location outside Canada (posting page)": 6
      },
-     "dropped_total": 663,
-     "postings_found": 664,
+     "dropped_total": 671,
+     "postings_found": 671,
      "search_results": {
-      "intern": 546,
-      "co-op": 1429,
+      "intern": 508,
+      "co-op": 1367,
       "student": 16
      }
     }
@@ -655,10 +667,10 @@
    "platform": "smartrecruiters",
    "ok": true,
    "rows": 5,
-   "seconds": 27.7,
+   "seconds": 6.9,
    "notes": [
     "0 postings in Canada matched the search",
-    "16 postings in Canada matched the search"
+    "17 postings in Canada matched the search"
    ],
    "origin": "SAP",
    "boards": [
@@ -681,9 +693,9 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 49.6,
+   "seconds": 50.6,
    "notes": [
-    "External_Career_Site: 8 intern titles, 6 possibly in Canada, up to 1009 search results past the first 400 not read"
+    "External_Career_Site: 9 intern titles, 7 possibly in Canada, up to 1010 search results past the first 400 not read"
    ],
    "origin": "Salesforce",
    "boards": [
@@ -691,15 +703,15 @@
      "board": "External_Career_Site",
      "rows": 0,
      "dropped": {
-      "not an intern title": 590,
+      "not an intern title": 594,
       "location outside Canada (search list)": 2,
-      "location outside Canada (posting page)": 6
+      "location outside Canada (posting page)": 7
      },
-     "dropped_total": 598,
-     "postings_found": 598,
+     "dropped_total": 603,
+     "postings_found": 603,
      "search_results": {
-      "intern": 695,
-      "co-op": 1409,
+      "intern": 687,
+      "co-op": 1410,
       "student": 10
      }
     }
@@ -710,7 +722,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 8.4,
+   "seconds": 7.6,
    "notes": [
     "Ext: 0 intern titles, 0 possibly in Canada",
     "uni: 0 intern titles, 0 possibly in Canada"
@@ -750,9 +762,9 @@
    "platform": "shopify",
    "ok": true,
    "rows": 0,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "notes": [
-    "121 postings listed"
+    "123 postings listed"
    ],
    "origin": "Shopify",
    "boards": [
@@ -769,9 +781,9 @@
    "platform": "ashby",
    "ok": true,
    "rows": 0,
-   "seconds": 21.9,
+   "seconds": 1.6,
    "notes": [
-    "wealthsimple: 20 postings, 0 intern titles, 0 look Canadian"
+    "wealthsimple: 21 postings, 0 intern titles, 0 look Canadian"
    ],
    "origin": "Wealthsimple",
    "boards": [
@@ -779,10 +791,10 @@
      "board": "Wealthsimple",
      "rows": 0,
      "dropped": {
-      "not an intern title": 20
+      "not an intern title": 21
      },
-     "dropped_total": 20,
-     "postings_found": 20
+     "dropped_total": 21,
+     "postings_found": 21
     }
    ]
   },
@@ -791,9 +803,9 @@
    "platform": "ashby",
    "ok": true,
    "rows": 0,
-   "seconds": 22.5,
+   "seconds": 1.2,
    "notes": [
-    "cohere: 130 postings, 0 intern titles, 0 look Canadian"
+    "cohere: 134 postings, 0 intern titles, 0 look Canadian"
    ],
    "origin": "Cohere",
    "boards": [
@@ -801,10 +813,10 @@
      "board": "Cohere",
      "rows": 0,
      "dropped": {
-      "not an intern title": 130
+      "not an intern title": 134
      },
-     "dropped_total": 130,
-     "postings_found": 130
+     "dropped_total": 134,
+     "postings_found": 134
     }
    ]
   },
@@ -813,7 +825,7 @@
    "platform": "csb",
    "ok": true,
    "rows": 0,
-   "seconds": 173.7,
+   "seconds": 4.5,
    "notes": [
     "0 search results, 0 intern titles"
    ],
@@ -831,27 +843,27 @@
    "source": "Ciena",
    "platform": "workday",
    "ok": true,
-   "rows": 2,
-   "seconds": 21.1,
+   "rows": 1,
+   "seconds": 37.8,
    "notes": [
-    "Careers: 5 intern titles, 3 possibly in Canada"
+    "Careers: 4 intern titles, 2 possibly in Canada"
    ],
    "origin": "Ciena",
    "boards": [
     {
      "board": "Careers",
-     "rows": 2,
+     "rows": 1,
      "dropped": {
-      "not an intern title": 177,
+      "not an intern title": 176,
       "location outside Canada (search list)": 2,
       "location outside Canada (posting page)": 1
      },
-     "dropped_total": 180,
-     "postings_found": 182,
+     "dropped_total": 179,
+     "postings_found": 180,
      "search_results": {
-      "intern": 95,
-      "co-op": 182,
-      "student": 3
+      "intern": 93,
+      "co-op": 180,
+      "student": 2
      }
     }
    ]
@@ -861,7 +873,7 @@
    "platform": "oracle",
    "ok": true,
    "rows": 0,
-   "seconds": 10.4,
+   "seconds": 9.6,
    "notes": [],
    "origin": "Nokia",
    "boards": [
@@ -878,9 +890,9 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 59.9,
+   "seconds": 60.0,
    "notes": [
-    "External_Career_Site: 3 intern titles, 3 possibly in Canada, up to 216 search results past the first 400 not read"
+    "External_Career_Site: 4 intern titles, 4 possibly in Canada, up to 230 search results past the first 400 not read"
    ],
    "origin": "Thomson Reuters",
    "boards": [
@@ -888,14 +900,14 @@
      "board": "External_Career_Site",
      "rows": 0,
      "dropped": {
-      "not an intern title": 469,
-      "location outside Canada (posting page)": 3
+      "not an intern title": 418,
+      "location outside Canada (posting page)": 4
      },
-     "dropped_total": 472,
-     "postings_found": 472,
+     "dropped_total": 422,
+     "postings_found": 422,
      "search_results": {
-      "intern": 496,
-      "co-op": 616,
+      "intern": 512,
+      "co-op": 630,
       "student": 5
      }
     }
@@ -906,9 +918,9 @@
    "platform": "greenhouse",
    "ok": true,
    "rows": 0,
-   "seconds": 1.5,
+   "seconds": 1.4,
    "notes": [
-    "geotab: 54 postings, 1 intern titles, 0 look Canadian",
+    "geotab: 57 postings, 1 intern titles, 0 look Canadian",
     "internshiplist2000: 0 postings, 0 intern titles, 0 look Canadian"
    ],
    "origin": "Geotab",
@@ -917,11 +929,11 @@
      "board": "Geotab",
      "rows": 0,
      "dropped": {
-      "not an intern title": 53,
+      "not an intern title": 56,
       "location outside Canada": 1
      },
-     "dropped_total": 54,
-     "postings_found": 54
+     "dropped_total": 57,
+     "postings_found": 57
     }
    ]
   },
@@ -930,7 +942,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 10.6,
+   "seconds": 10.8,
    "notes": [
     "ClioCareerSite: 0 intern titles, 0 possibly in Canada"
    ],
@@ -940,13 +952,13 @@
      "board": "ClioCareerSite",
      "rows": 0,
      "dropped": {
-      "not an intern title": 150
+      "not an intern title": 148
      },
-     "dropped_total": 150,
-     "postings_found": 150,
+     "dropped_total": 148,
+     "postings_found": 148,
      "search_results": {
-      "intern": 74,
-      "co-op": 150,
+      "intern": 73,
+      "co-op": 148,
       "student": 1
      }
     }
@@ -957,9 +969,9 @@
    "platform": "csb",
    "ok": true,
    "rows": 0,
-   "seconds": 11.3,
+   "seconds": 14.8,
    "notes": [
-    "157 search results, 0 intern titles"
+    "152 search results, 0 intern titles"
    ],
    "origin": "Rogers",
    "boards": [
@@ -976,7 +988,7 @@
    "platform": "csb",
    "ok": true,
    "rows": 0,
-   "seconds": 6.3,
+   "seconds": 6.2,
    "notes": [
     "26 search results, 0 intern titles"
    ],
@@ -995,7 +1007,7 @@
    "platform": "avature",
    "ok": true,
    "rows": 1,
-   "seconds": 20.6,
+   "seconds": 22.5,
    "notes": [],
    "origin": "Electronic Arts",
    "boards": [
@@ -1012,9 +1024,9 @@
    "platform": "smartrecruiters",
    "ok": true,
    "rows": 0,
-   "seconds": 23.0,
+   "seconds": 1.9,
    "notes": [
-    "26 postings in Canada matched the search"
+    "28 postings in Canada matched the search"
    ],
    "origin": "Ubisoft",
    "boards": [
@@ -1031,7 +1043,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 4,
-   "seconds": 11.0,
+   "seconds": 10.1,
    "notes": [
     "TMX_Careers: 4 intern titles, 4 possibly in Canada"
    ],
@@ -1041,13 +1053,13 @@
      "board": "TMX_Careers",
      "rows": 4,
      "dropped": {
-      "not an intern title": 78
+      "not an intern title": 76
      },
-     "dropped_total": 78,
-     "postings_found": 82,
+     "dropped_total": 76,
+     "postings_found": 80,
      "search_results": {
-      "intern": 48,
-      "co-op": 82,
+      "intern": 46,
+      "co-op": 80,
       "student": 1
      }
     }
@@ -1058,7 +1070,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 9,
-   "seconds": 9.7,
+   "seconds": 10.2,
    "notes": [
     "Capital_One: 9 intern titles, 9 possibly in Canada"
    ],
@@ -1068,12 +1080,12 @@
      "board": "Capital_One",
      "rows": 9,
      "dropped": {
-      "not an intern title": 50
+      "not an intern title": 52
      },
-     "dropped_total": 50,
-     "postings_found": 59,
+     "dropped_total": 52,
+     "postings_found": 61,
      "search_results": {
-      "Toronto": 59
+      "Toronto": 61
      }
     }
    ]
@@ -1082,10 +1094,10 @@
    "source": "Kinaxis",
    "platform": "jibe",
    "ok": false,
-   "error": "Kinaxis: ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C03A7F0B90>, 'Connection to kinaxis.jibeapply.com timed out. (connect timeout=25)'))",
-   "trace": "t internship\\radar_scraper.py\", line 966, in run_source\n    READERS[platform](src, **b)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 618, in read_jibe\n    src.get(f\"{base}{jobs_path}\")                 # sets the session cookie the API expects\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 307, in get\n    return self._call(self.s.get, url, **kw)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C03A7F0B90>, 'Connection to kinaxis.jibeapply.com timed out. (connect timeout=25)'))\n",
+   "error": "Kinaxis: ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001686A2ABC50>, 'Connection to kinaxis.jibeapply.com timed out. (connect timeout=25)'))",
+   "trace": "t internship\\radar_scraper.py\", line 966, in run_source\n    READERS[platform](src, **b)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 618, in read_jibe\n    src.get(f\"{base}{jobs_path}\")                 # sets the session cookie the API expects\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Claude Code\\Sachit internship\\radar_scraper.py\", line 307, in get\n    return self._call(self.s.get, url, **kw)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001686A2ABC50>, 'Connection to kinaxis.jibeapply.com timed out. (connect timeout=25)'))\n",
    "rows": 0,
-   "seconds": 63.7,
+   "seconds": 63.6,
    "notes": [],
    "origin": "Kinaxis",
    "boards": [
@@ -1094,7 +1106,7 @@
      "rows": 0,
      "dropped": {},
      "dropped_total": 0,
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C03A7F0B90>, 'Connection to kinaxis.jibeapply.com timed out. (connect timeout=25)'))"
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001686A2ABC50>, 'Connection to kinaxis.jibeapply.com timed out. (connect timeout=25)'))"
     }
    ]
   },
@@ -1103,7 +1115,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 1,
-   "seconds": 16.7,
+   "seconds": 15.8,
    "notes": [
     "altera: 9 intern titles, 3 possibly in Canada"
    ],
@@ -1120,8 +1132,8 @@
      "dropped_total": 178,
      "postings_found": 179,
      "search_results": {
-      "intern": 81,
-      "co-op": 159,
+      "intern": 80,
+      "co-op": 160,
       "student": 11
      }
     }
@@ -1132,9 +1144,9 @@
    "platform": "ashby",
    "ok": true,
    "rows": 0,
-   "seconds": 21.9,
+   "seconds": 0.7,
    "notes": [
-    "cerebras: 113 postings, 2 intern titles, 0 look Canadian"
+    "cerebras: 107 postings, 0 intern titles, 0 look Canadian"
    ],
    "origin": "Cerebras",
    "boards": [
@@ -1142,11 +1154,10 @@
      "board": "Cerebras",
      "rows": 0,
      "dropped": {
-      "not an intern title": 111,
-      "location outside Canada": 2
+      "not an intern title": 107
      },
-     "dropped_total": 113,
-     "postings_found": 113
+     "dropped_total": 107,
+     "postings_found": 107
     }
    ]
   },
@@ -1177,7 +1188,7 @@
    "platform": "greenhouse",
    "ok": true,
    "rows": 1,
-   "seconds": 0.7,
+   "seconds": 0.9,
    "notes": [
     "epicgames: 105 postings, 6 intern titles, 1 look Canadian"
    ],
@@ -1200,7 +1211,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 3,
-   "seconds": 31.0,
+   "seconds": 30.8,
    "notes": [
     "Desjardins: 3 intern titles, 3 possibly in Canada"
    ],
@@ -1210,15 +1221,15 @@
      "board": "Desjardins",
      "rows": 3,
      "dropped": {
-      "not an intern title": 234
+      "not an intern title": 223
      },
-     "dropped_total": 234,
-     "postings_found": 237,
+     "dropped_total": 223,
+     "postings_found": 226,
      "search_results": {
-      "intern": 63,
-      "co-op": 207,
+      "intern": 62,
+      "co-op": 198,
       "student": 6,
-      "stage": 237,
+      "stage": 226,
       "stagiaire": 1
      }
     }
@@ -1228,29 +1239,29 @@
    "source": "CAE",
    "platform": "workday",
    "ok": true,
-   "rows": 2,
-   "seconds": 38.1,
+   "rows": 1,
+   "seconds": 36.6,
    "notes": [
-    "career: 5 intern titles, 3 possibly in Canada"
+    "career: 4 intern titles, 2 possibly in Canada"
    ],
    "origin": "CAE",
    "boards": [
     {
      "board": "career",
-     "rows": 2,
+     "rows": 1,
      "dropped": {
       "not an intern title": 311,
       "location outside Canada (search list)": 2,
       "location outside Canada (posting page)": 1
      },
      "dropped_total": 314,
-     "postings_found": 316,
+     "postings_found": 315,
      "search_results": {
-      "intern": 202,
-      "co-op": 316,
-      "student": 45,
-      "stage": 7,
-      "stagiaire": 2
+      "intern": 201,
+      "co-op": 315,
+      "student": 44,
+      "stage": 6,
+      "stagiaire": 1
      }
     }
    ]
@@ -1259,23 +1270,23 @@
    "source": "Motorola Solutions",
    "platform": "workday",
    "ok": true,
-   "rows": 1,
-   "seconds": 3.3,
+   "rows": 2,
+   "seconds": 4.1,
    "notes": [
-    "Careers: 1 intern titles, 1 possibly in Canada"
+    "Careers: 2 intern titles, 2 possibly in Canada"
    ],
    "origin": "Motorola Solutions",
    "boards": [
     {
      "board": "Careers",
-     "rows": 1,
+     "rows": 2,
      "dropped": {
       "not an intern title": 26
      },
      "dropped_total": 26,
-     "postings_found": 27,
+     "postings_found": 28,
      "search_results": {
-      "(all)": 27
+      "(all)": 28
      }
     }
    ]
@@ -1285,7 +1296,7 @@
    "platform": "lever",
    "ok": true,
    "rows": 0,
-   "seconds": 2.1,
+   "seconds": 1.9,
    "notes": [
     "magnetforensics: 30 postings, 0 intern titles, 0 look Canadian"
    ],
@@ -1307,7 +1318,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 1,
-   "seconds": 3.9,
+   "seconds": 3.8,
    "notes": [
     "AIMCoCareers: no Canada filter, first 100 results scanned",
     "AIMCoCareers: 1 intern titles, 1 possibly in Canada"
@@ -1318,13 +1329,13 @@
      "board": "AIMCoCareers",
      "rows": 1,
      "dropped": {
-      "not an intern title": 4
+      "not an intern title": 5
      },
-     "dropped_total": 4,
-     "postings_found": 5,
+     "dropped_total": 5,
+     "postings_found": 6,
      "search_results": {
       "intern": 2,
-      "co-op": 5,
+      "co-op": 6,
       "student": 1
      }
     }
@@ -1335,7 +1346,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 9,
-   "seconds": 15.3,
+   "seconds": 14.8,
    "notes": [
     "APTIV_CAREERS: searched within its Canada filter",
     "APTIV_CAREERS: 9 intern titles, 9 possibly in Canada"
@@ -1363,7 +1374,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 3,
-   "seconds": 17.1,
+   "seconds": 18.9,
    "notes": [
     "CanadianSolar: searched within its Canada filter",
     "CanadianSolar: 3 intern titles, 3 possibly in Canada",
@@ -1408,7 +1419,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 6.5,
+   "seconds": 7.4,
    "notes": [
     "External_Career_Site: no Canada filter, first 100 results scanned",
     "External_Career_Site: 0 intern titles, 0 possibly in Canada"
@@ -1436,7 +1447,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 19,
-   "seconds": 42.8,
+   "seconds": 40.3,
    "notes": [
     "hitachi: searched within its Canada filter",
     "hitachi: 19 intern titles, 19 possibly in Canada"
@@ -1464,7 +1475,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 1,
-   "seconds": 44.8,
+   "seconds": 25.0,
    "notes": [
     "CareerDepotCanada: searched within its Canada filter",
     "CareerDepotCanada: 1 intern titles, 1 possibly in Canada"
@@ -1475,13 +1486,13 @@
      "board": "CareerDepotCanada",
      "rows": 1,
      "dropped": {
-      "not an intern title": 219
+      "not an intern title": 237
      },
-     "dropped_total": 219,
-     "postings_found": 220,
+     "dropped_total": 237,
+     "postings_found": 238,
      "search_results": {
-      "intern": 73,
-      "co-op": 220,
+      "intern": 77,
+      "co-op": 238,
       "student": 1
      }
     }
@@ -1492,7 +1503,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 8.0,
+   "seconds": 6.0,
    "notes": [
     "Interac: no Canada filter, first 100 results scanned",
     "Interac: 0 intern titles, 0 possibly in Canada"
@@ -1503,13 +1514,13 @@
      "board": "Interac",
      "rows": 0,
      "dropped": {
-      "not an intern title": 51
+      "not an intern title": 49
      },
-     "dropped_total": 51,
-     "postings_found": 51,
+     "dropped_total": 49,
+     "postings_found": 49,
      "search_results": {
-      "intern": 21,
-      "co-op": 51,
+      "intern": 19,
+      "co-op": 49,
       "student": 0
      }
     }
@@ -1520,10 +1531,10 @@
    "platform": "workday",
    "ok": true,
    "rows": 1,
-   "seconds": 17.6,
+   "seconds": 15.4,
    "notes": [
     "MyNelnet: no Canada filter, first 100 results scanned",
-    "MyNelnet: 10 intern titles, 2 possibly in Canada"
+    "MyNelnet: 9 intern titles, 2 possibly in Canada"
    ],
    "origin": "Nelnet",
    "boards": [
@@ -1531,16 +1542,16 @@
      "board": "MyNelnet",
      "rows": 1,
      "dropped": {
-      "not an intern title": 60,
-      "location outside Canada (search list)": 8,
+      "not an intern title": 59,
+      "location outside Canada (search list)": 7,
       "location outside Canada (posting page)": 1
      },
-     "dropped_total": 69,
-     "postings_found": 70,
+     "dropped_total": 67,
+     "postings_found": 68,
      "search_results": {
-      "intern": 41,
-      "co-op": 70,
-      "student": 70
+      "intern": 39,
+      "co-op": 68,
+      "student": 68
      }
     }
    ]
@@ -1550,7 +1561,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 0,
-   "seconds": 4.1,
+   "seconds": 4.5,
    "notes": [
     "external: searched within its Canada filter",
     "external: 0 intern titles, 0 possibly in Canada"
@@ -1577,21 +1588,21 @@
    "source": "Ryan",
    "platform": "workday",
    "ok": true,
-   "rows": 8,
-   "seconds": 14.6,
+   "rows": 7,
+   "seconds": 11.5,
    "notes": [
     "RyanCareers: searched within its Canada filter",
-    "RyanCareers: 8 intern titles, 8 possibly in Canada"
+    "RyanCareers: 7 intern titles, 7 possibly in Canada"
    ],
    "origin": "Ryan",
    "boards": [
     {
      "board": "RyanCareers",
-     "rows": 8,
+     "rows": 7,
      "dropped": {
-      "not an intern title": 8
+      "not an intern title": 9
      },
-     "dropped_total": 8,
+     "dropped_total": 9,
      "postings_found": 16,
      "search_results": {
       "intern": 15,
@@ -1605,13 +1616,13 @@
    "source": "SOTI",
    "platform": "workday",
    "ok": true,
-   "rows": 18,
-   "seconds": 27.9,
+   "rows": 16,
+   "seconds": 25.6,
    "notes": [
     "Careers: no Canada filter, first 100 results scanned",
     "Careers: 0 intern titles, 0 possibly in Canada",
     "SOTI-Next-Gen: no Canada filter, first 100 results scanned",
-    "SOTI-Next-Gen: 19 intern titles, 18 possibly in Canada"
+    "SOTI-Next-Gen: 17 intern titles, 16 possibly in Canada"
    ],
    "origin": "SOTI",
    "boards": [
@@ -1631,15 +1642,15 @@
     },
     {
      "board": "SOTI-Next-Gen",
-     "rows": 18,
+     "rows": 16,
      "dropped": {
       "location outside Canada (search list)": 1
      },
      "dropped_total": 1,
-     "postings_found": 19,
+     "postings_found": 17,
      "search_results": {
-      "intern": 19,
-      "co-op": 18,
+      "intern": 17,
+      "co-op": 16,
       "student": 3
      }
     }
@@ -1649,26 +1660,26 @@
    "source": "Trane Technologies (BrainBox AI)",
    "platform": "workday",
    "ok": true,
-   "rows": 8,
-   "seconds": 11.6,
+   "rows": 7,
+   "seconds": 10.5,
    "notes": [
     "Trane_Technologies_Careers: searched within its Canada filter",
-    "Trane_Technologies_Careers: 8 intern titles, 8 possibly in Canada"
+    "Trane_Technologies_Careers: 7 intern titles, 7 possibly in Canada"
    ],
    "origin": "Trane Technologies (BrainBox AI)",
    "boards": [
     {
      "board": "Trane_Technologies_Careers",
-     "rows": 8,
+     "rows": 7,
      "dropped": {
       "not an intern title": 23
      },
      "dropped_total": 23,
-     "postings_found": 31,
+     "postings_found": 30,
      "search_results": {
-      "intern": 18,
-      "co-op": 31,
-      "student": 2
+      "intern": 17,
+      "co-op": 30,
+      "student": 1
      }
     }
    ]
@@ -1678,7 +1689,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 1,
-   "seconds": 6.4,
+   "seconds": 5.9,
    "notes": [
     "TrimbleCareers: searched within its Canada filter",
     "TrimbleCareers: 1 intern titles, 1 possibly in Canada"
@@ -1689,13 +1700,13 @@
      "board": "TrimbleCareers",
      "rows": 1,
      "dropped": {
-      "not an intern title": 6
+      "not an intern title": 7
      },
-     "dropped_total": 6,
-     "postings_found": 7,
+     "dropped_total": 7,
+     "postings_found": 8,
      "search_results": {
-      "intern": 7,
-      "co-op": 7,
+      "intern": 8,
+      "co-op": 8,
       "student": 1
      }
     }
@@ -1706,7 +1717,7 @@
    "platform": "workday",
    "ok": true,
    "rows": 2,
-   "seconds": 12.3,
+   "seconds": 13.0,
    "notes": [
     "Workday_Early_Career: searched within its Canada filter",
     "Workday_Early_Career: 2 intern titles, 2 possibly in Canada"
@@ -1731,16 +1742,16 @@
    "source": "Acumatica",
    "platform": "smartrecruiters",
    "ok": true,
-   "rows": 1,
-   "seconds": 23.5,
+   "rows": 0,
+   "seconds": 1.8,
    "notes": [
-    "3 postings in Canada matched the search"
+    "2 postings in Canada matched the search"
    ],
    "origin": "Acumatica",
    "boards": [
     {
      "board": "Acumatica",
-     "rows": 1,
+     "rows": 0,
      "dropped": {},
      "dropped_total": 0
     }
@@ -1751,9 +1762,9 @@
    "platform": "ashby",
    "ok": true,
    "rows": 6,
-   "seconds": 22.1,
+   "seconds": 0.7,
    "notes": [
-    "rivianvw.tech: 165 postings, 26 intern titles, 6 look Canadian"
+    "rivianvw.tech: 164 postings, 25 intern titles, 6 look Canadian"
    ],
    "origin": "Rivian and Volkswagen Group Technologies",
    "boards": [
@@ -1762,10 +1773,10 @@
      "rows": 6,
      "dropped": {
       "not an intern title": 139,
-      "location outside Canada": 20
+      "location outside Canada": 19
      },
-     "dropped_total": 159,
-     "postings_found": 165
+     "dropped_total": 158,
+     "postings_found": 164
     }
    ]
   },
@@ -1774,9 +1785,9 @@
    "platform": "ashby",
    "ok": true,
    "rows": 0,
-   "seconds": 21.8,
+   "seconds": 1.0,
    "notes": [
-    "super.com: 11 postings, 0 intern titles, 0 look Canadian"
+    "super.com: 10 postings, 0 intern titles, 0 look Canadian"
    ],
    "origin": "Super.com",
    "boards": [
@@ -1784,10 +1795,10 @@
      "board": "Super.com",
      "rows": 0,
      "dropped": {
-      "not an intern title": 11
+      "not an intern title": 10
      },
-     "dropped_total": 11,
-     "postings_found": 11
+     "dropped_total": 10,
+     "postings_found": 10
     }
    ]
   },
@@ -1796,9 +1807,9 @@
    "platform": "ashby",
    "ok": true,
    "rows": 1,
-   "seconds": 22.5,
+   "seconds": 0.7,
    "notes": [
-    "telus-digital: 44 postings, 1 intern titles, 1 look Canadian"
+    "telus-digital: 43 postings, 1 intern titles, 1 look Canadian"
    ],
    "origin": "TELUS Digital",
    "boards": [
@@ -1806,10 +1817,10 @@
      "board": "TELUS Digital",
      "rows": 1,
      "dropped": {
-      "not an intern title": 43
+      "not an intern title": 42
      },
-     "dropped_total": 43,
-     "postings_found": 44
+     "dropped_total": 42,
+     "postings_found": 43
     }
    ]
   },
@@ -1818,7 +1829,7 @@
    "platform": "ashby",
    "ok": true,
    "rows": 0,
-   "seconds": 22.5,
+   "seconds": 0.7,
    "notes": [
     "pebl: 31 postings, 1 intern titles, 0 look Canadian"
    ],
@@ -1841,7 +1852,7 @@
    "platform": "greenhouse",
    "ok": true,
    "rows": 1,
-   "seconds": 0.8,
+   "seconds": 0.7,
    "notes": [
     "brave: 5 postings, 1 intern titles, 1 look Canadian"
    ],
@@ -1887,7 +1898,7 @@
    "rows": 0,
    "seconds": 0.7,
    "notes": [
-    "workstream: 42 postings, 0 intern titles, 0 look Canadian"
+    "workstream: 43 postings, 0 intern titles, 0 look Canadian"
    ],
    "origin": "Workstream",
    "boards": [
@@ -1895,10 +1906,10 @@
      "board": "Workstream",
      "rows": 0,
      "dropped": {
-      "not an intern title": 42
+      "not an intern title": 43
      },
-     "dropped_total": 42,
-     "postings_found": 42
+     "dropped_total": 43,
+     "postings_found": 43
     }
    ]
   },
@@ -1910,7 +1921,7 @@
    "seconds": 1.4,
    "notes": [
     "sonyplaystationworkdaysandbox: 29 postings, 1 intern titles, 1 look Canadian",
-    "sonyinteractiveentertainmentglobal: 177 postings, 0 intern titles, 0 look Canadian"
+    "sonyinteractiveentertainmentglobal: 174 postings, 0 intern titles, 0 look Canadian"
    ],
    "origin": "PlayStation",
    "boards": [
@@ -1918,10 +1929,10 @@
      "board": "PlayStation",
      "rows": 1,
      "dropped": {
-      "not an intern title": 205
+      "not an intern title": 202
      },
-     "dropped_total": 205,
-     "postings_found": 206
+     "dropped_total": 202,
+     "postings_found": 203
     }
    ]
   },
@@ -1930,7 +1941,7 @@
    "platform": "eightfold",
    "ok": true,
    "rows": 0,
-   "seconds": 170.3,
+   "seconds": 1.8,
    "notes": [],
    "origin": "Ericsson",
    "boards": [
@@ -1947,9 +1958,9 @@
    "platform": "csb",
    "ok": true,
    "rows": 29,
-   "seconds": 39.4,
+   "seconds": 42.6,
    "notes": [
-    "279 search results, 29 intern titles"
+    "280 search results, 29 intern titles"
    ],
    "origin": "Celestica",
    "boards": [
@@ -1966,9 +1977,9 @@
    "platform": "recruitee",
    "ok": true,
    "rows": 51,
-   "seconds": 3.3,
+   "seconds": 3.2,
    "notes": [
-    "huaweicanada: 188 postings, 51 intern titles, 51 look Canadian"
+    "huaweicanada: 187 postings, 51 intern titles, 51 look Canadian"
    ],
    "origin": "Huawei Technologies Canada",
    "boards": [
@@ -1976,10 +1987,10 @@
      "board": "Huawei Technologies Canada",
      "rows": 51,
      "dropped": {
-      "not an intern title": 137
+      "not an intern title": 136
      },
-     "dropped_total": 137,
-     "postings_found": 188
+     "dropped_total": 136,
+     "postings_found": 187
     }
    ]
   },
@@ -1988,7 +1999,7 @@
    "platform": "google",
    "ok": true,
    "rows": 7,
-   "seconds": 200.2,
+   "seconds": 31.7,
    "notes": [
     "7 jobs matched, 7 found",
     "Google: 7 postings, 7 intern titles, 7 look Canadian"
