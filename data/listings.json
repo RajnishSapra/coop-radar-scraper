@@ -25,7 +25,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, SQL, ML/AI, BI tools",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Aecom2",
@@ -39,7 +39,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, tech competencies",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Alstom",
@@ -235,7 +235,7 @@
   "reopened": "",
   "tech": "chip",
   "tech_reason": "chip design: analog/mixed-signal, chip verification",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Analysis Group",
@@ -767,20 +767,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, SQL, software practice, tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Junior Cloud Engineer, Summer 2027 (Co-op/Internship) - 16 months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "16 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Cloud-Engineer--Summer-2027--Co-op-Internship----16-months_R260029417",
-  "posted": "2026-12-15",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "cloud/DevOps, scripting/automation, tech competencies, tech department",
   "last_seen": ""
  },
  {
@@ -1383,7 +1369,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, JavaScript, ML frameworks, ML/AI, data engineering, scripting/automation",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Brave",
@@ -1523,7 +1509,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Canadiansolar",
@@ -1537,7 +1523,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Capital One",
@@ -1579,7 +1565,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice, quant/stats, tech competencies",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Capital One",
@@ -1607,7 +1593,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, ML/AI, data engineering, cloud/DevOps, Linux/OS, software practice, quant/stats, data science, tech competencies",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Capital One",
@@ -1635,7 +1621,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, quant/stats",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Capital One",
@@ -1719,20 +1705,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, ML/AI, scripting/automation, quant/stats",
-  "last_seen": ""
- },
- {
-  "company": "Celestica",
-  "title": "Student Intern, Aerospace & Defense",
-  "location": "Toronto, ON, CA",
-  "term_raw": "May 2027, 16 months",
-  "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Aerospace-&amp;-Defense-ON/1459038633/",
-  "posted": "2026-12-18",
-  "source": "Career sites",
-  "origin": "Celestica",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
  },
  {
@@ -2125,7 +2097,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, quant/stats",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Ciena",
@@ -2139,20 +2111,6 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree",
-  "last_seen": ""
- },
- {
-  "company": "Cisco",
-  "title": "Software Developer Embedded Systems I (Co-op) - Canada",
-  "location": "Kanata, Ontario, Canada; Saint-Laurent, Quebec, Canada; Calgary, Alberta, Canada; Toronto, Ontario, Canada; Montreal, Quebec, Canada; Ottawa, Ontario, Canada",
-  "term_raw": "",
-  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111",
-  "posted": "2026-12-16",
-  "source": "Career sites",
-  "origin": "Cisco",
-  "reopened": "Reopened Dec 16 (first posted Nov 6)",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, C/C++, cloud/DevOps, Linux/OS, software practice, scripting/automation, embedded/firmware, networking, tech competencies",
   "last_seen": ""
  },
  {
@@ -2256,9 +2214,9 @@
  {
   "company": "Google",
   "title": "Research Intern, PhD, Summer 2027",
-  "location": "Toronto, ON, Canada; Waterloo, ON, Canada",
+  "location": "Montreal, QC, Canada",
   "term_raw": "",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/104496653687235270-research-intern-phd-summer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/131287072689267398-research-intern-phd-summer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2270,9 +2228,9 @@
  {
   "company": "Google",
   "title": "Research Intern, PhD, Summer 2027",
-  "location": "Montreal, QC, Canada",
+  "location": "Toronto, ON, Canada; Waterloo, ON, Canada",
   "term_raw": "",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/131287072689267398-research-intern-phd-summer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/104496653687235270-research-intern-phd-summer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2326,9 +2284,9 @@
  {
   "company": "Google",
   "title": "Student Researcher, PhD, Winter-Summer 2027",
-  "location": "Montreal, QC, Canada",
+  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
   "term_raw": "January - August 2027",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/141525012002546374-student-researcher-phd-wintersummer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/75043041429070534-student-researcher-phd-wintersummer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2340,9 +2298,9 @@
  {
   "company": "Google",
   "title": "Student Researcher, PhD, Winter-Summer 2027",
-  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
+  "location": "Montreal, QC, Canada",
   "term_raw": "January - August 2027",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/75043041429070534-student-researcher-phd-wintersummer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/141525012002546374-student-researcher-phd-wintersummer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2433,7 +2391,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, other languages, scripting/automation",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Hitachi",
@@ -2685,7 +2643,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "no posting text",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Huawei Technologies Canada",
@@ -3791,21 +3749,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-19"
- },
- {
-  "company": "L3Harris",
-  "title": "Embedded Software Engineering Intern",
-  "location": "Ottawa, ON, Canada",
-  "term_raw": "",
-  "url": "https://careers.l3harris.com/en/job/ottawa/embedded-software-engineering-intern/4832/104127671952",
-  "posted": "2026-12-03",
-  "source": "Foorilla",
-  "origin": "Foorilla",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, embedded/firmware",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "MULTIVERSE COMPUTING",
@@ -3828,20 +3772,6 @@
   "term_raw": "",
   "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Montreal-Quebec/Actuarial-Co-op-Program-2027-Montreal_JR26080424",
   "posted": "2026-12-08",
-  "source": "Career sites",
-  "origin": "Manulife Financial",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Manulife Financial",
-  "title": "Product Intern",
-  "location": "Toronto, Ontario",
-  "term_raw": "",
-  "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Toronto-Ontario/Product-Intern_JR26080567",
-  "posted": "2026-12-17",
   "source": "Career sites",
   "origin": "Manulife Financial",
   "reopened": "",
@@ -3903,7 +3833,7 @@
   "reopened": "",
   "tech": "chip",
   "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC, physical design",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Marvell",
@@ -3917,7 +3847,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, data engineering",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Marvell",
@@ -3931,7 +3861,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, other languages, software practice, quant/stats",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Microsoft",
@@ -4435,7 +4365,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, data engineering, Linux/OS, software practice, scripting/automation, tech competencies",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -7137,7 +7067,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, SQL, JavaScript, ML/AI, software practice",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Sapitbusinesssysteme",
@@ -7151,7 +7081,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree, BI tools",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7165,7 +7095,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7179,7 +7109,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, data science, BI tools",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7193,7 +7123,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7207,7 +7137,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7221,7 +7151,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7235,7 +7165,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7249,7 +7179,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Saputo",
@@ -7263,7 +7193,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Sbdinc",
@@ -7277,7 +7207,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "SQL, BI tools",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Scotiabank",
@@ -8509,7 +8439,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Linux/OS, networking",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Workday",
@@ -8523,7 +8453,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, ML/AI, cloud/DevOps, software practice, data science, tech competencies",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "company": "Workday",
