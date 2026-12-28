@@ -39,7 +39,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, tech competencies",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Altera",
@@ -207,7 +207,7 @@
   "reopened": "",
   "tech": "chip",
   "tech_reason": "chip design: analog/mixed-signal, chip verification",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Aptiv",
@@ -365,62 +365,6 @@
  },
  {
   "company": "Bank of Montreal",
-  "title": "Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Analyst, Capital Markets Treasury, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Analyst--Capital-Markets-Treasury--Summer-2027--Co-op-Internship----4-Months_R260032869",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Analyst, Planning and Forecasting, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Analyst--Planning-and-Forecasting--Summer-2027--Co-op-Internship----4-Months_R260032955",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Audit Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Audit-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032931",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
   "title": "BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary",
   "location": "Calgary, AB, CAN",
   "term_raw": "",
@@ -477,20 +421,6 @@
  },
  {
   "company": "Bank of Montreal",
-  "title": "Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
   "title": "Business Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
   "location": "Toronto, ON, CAN",
   "term_raw": "",
@@ -533,20 +463,6 @@
  },
  {
   "company": "Bank of Montreal",
-  "title": "Credit Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Credit-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032960",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, SQL, ML/AI, BI tools",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
   "title": "Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months",
   "location": "Toronto, ON, CAN",
   "term_raw": "",
@@ -557,34 +473,6 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "CS degree, Python, SQL, ML/AI, data engineering, software practice, data science, BI tools, tech competencies",
   "last_seen": ""
  },
  {
@@ -613,34 +501,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, ML/AI, software practice, data science, tech competencies, tech department",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Finance-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032928",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "Python, SQL, BI tools",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Financial Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Financial-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032870",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
  },
  {
@@ -757,20 +617,6 @@
  },
  {
   "company": "Bank of Montreal",
-  "title": "Market Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Market-Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032959",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, SQL, ML/AI, BI tools",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
   "title": "Marketing Coordinator, Summer 2027 (Co-op/Internship) - 4 Months",
   "location": "Toronto, ON, CAN",
   "term_raw": "",
@@ -804,132 +650,6 @@
   "term_raw": "12 months",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Halifax-NS-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260034137-2",
   "posted": "2026-12-16",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Halifax, NS, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Halifax-NS-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260033218-2",
-  "posted": "2026-12-02",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Vancouver, BC, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Vancouver-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031135",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Victoria, BC, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Victoria-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031137",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Vancouver, BC, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Vancouver-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031142",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Edmonton, AB, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Edmonton-AB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031128",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Calgary, AB, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Calgary-AB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031131",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Saskatoon, SK, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Saskatoon-SK-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031132",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Winnipeg, MB, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Winnipeg-MB-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031133-3",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "12 months",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031144",
-  "posted": "2026-11-27",
   "source": "Career sites",
   "origin": "Bank of Montreal",
   "reopened": "",
@@ -1037,20 +757,6 @@
  },
  {
   "company": "Bank of Montreal",
-  "title": "Product Associate, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2",
-  "posted": "2026-11-27",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
   "title": "Product Control Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
   "location": "Toronto, ON, CAN",
   "term_raw": "",
@@ -1131,34 +837,6 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032965",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, SQL, ML/AI, BI tools",
-  "last_seen": ""
- },
- {
-  "company": "Bank of Montreal",
-  "title": "Risk Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Risk-Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032963",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, SQL, ML/AI, BI tools, tech competencies",
   "last_seen": ""
  },
  {
@@ -1246,20 +924,6 @@
   "last_seen": ""
  },
  {
-  "company": "Bank of Montreal",
-  "title": "Valuation Product Controls Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
-  "location": "Toronto, ON, CAN",
-  "term_raw": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
-  "posted": "2026-11-30",
-  "source": "Career sites",
-  "origin": "Bank of Montreal",
-  "reopened": "",
-  "tech": "yes",
-  "tech_reason": "Python, SQL, quant/stats, BI tools, tech competencies",
-  "last_seen": ""
- },
- {
   "company": "Boson AI",
   "title": "Internship - MScAC 2027",
   "location": "Toronto",
@@ -1271,7 +935,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, JavaScript, ML frameworks, ML/AI, data engineering, scripting/automation",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Brave",
@@ -1411,7 +1075,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice, quant/stats, tech competencies",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Capital One",
@@ -1439,7 +1103,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, ML/AI, data engineering, cloud/DevOps, Linux/OS, software practice, quant/stats, data science, tech competencies",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Capital One",
@@ -1467,7 +1131,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, quant/stats",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Capital One",
@@ -1765,20 +1429,6 @@
  },
  {
   "company": "Celestica",
-  "title": "Student Intern, Human Resources (Global Compensation)",
-  "location": "Toronto, ON, CA",
-  "term_raw": "May 2027, 14 months",
-  "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Human-Resources-%28Global-Compensation%29-ON/1448227733/",
-  "posted": "2026-12-12",
-  "source": "Career sites",
-  "origin": "Celestica",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Celestica",
   "title": "Student Intern, Human Resources Information Systems (HRIS)",
   "location": "Toronto, ON, CA",
   "term_raw": "May 2027, 16 months",
@@ -1797,7 +1447,7 @@
   "location": "Newmarket, ON, CA",
   "term_raw": "May 2027, 16 months",
   "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Planning-Associate-ON/1443371833/",
-  "posted": "2026-11-28",
+  "posted": "2026-12-27",
   "source": "Career sites",
   "origin": "Celestica",
   "reopened": "",
@@ -1943,7 +1593,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, quant/stats",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ciena",
@@ -2046,9 +1696,9 @@
  {
   "company": "Google",
   "title": "Research Intern, PhD, Summer 2027",
-  "location": "Montreal, QC, Canada",
+  "location": "Toronto, ON, Canada; Waterloo, ON, Canada",
   "term_raw": "",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/131287072689267398-research-intern-phd-summer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/104496653687235270-research-intern-phd-summer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2060,9 +1710,9 @@
  {
   "company": "Google",
   "title": "Research Intern, PhD, Summer 2027",
-  "location": "Toronto, ON, Canada; Waterloo, ON, Canada",
+  "location": "Montreal, QC, Canada",
   "term_raw": "",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/104496653687235270-research-intern-phd-summer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/131287072689267398-research-intern-phd-summer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2116,9 +1766,9 @@
  {
   "company": "Google",
   "title": "Student Researcher, PhD, Winter-Summer 2027",
-  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
+  "location": "Montreal, QC, Canada",
   "term_raw": "January - August 2027",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/75043041429070534-student-researcher-phd-wintersummer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/141525012002546374-student-researcher-phd-wintersummer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2130,9 +1780,9 @@
  {
   "company": "Google",
   "title": "Student Researcher, PhD, Winter-Summer 2027",
-  "location": "Montreal, QC, Canada",
+  "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
   "term_raw": "January - August 2027",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/141525012002546374-student-researcher-phd-wintersummer-2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/75043041429070534-student-researcher-phd-wintersummer-2027",
   "posted": "",
   "source": "Career sites",
   "origin": "Google",
@@ -2195,7 +1845,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, other languages, scripting/automation",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hitachi",
@@ -3469,7 +3119,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Manulife Financial",
@@ -3539,7 +3189,7 @@
   "reopened": "",
   "tech": "chip",
   "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC, physical design",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -3553,7 +3203,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, data engineering",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -3567,7 +3217,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, other languages, software practice, quant/stats",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Microsoft",
@@ -3609,20 +3259,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, ML/AI, tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Microsoft",
-  "title": "Stagiaire en opérations critiques Centre de données / Critical Environment Ops INTERN Data Center",
-  "location": "Canada, Québec, Quebec City",
-  "term_raw": "6 months",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557021518",
-  "posted": "2026-12-08",
-  "source": "Career sites",
-  "origin": "Microsoft",
-  "reopened": "",
-  "tech": "unsure",
-  "tech_reason": "cloud/DevOps",
   "last_seen": ""
  },
  {
@@ -4734,20 +4370,6 @@
  {
   "company": "Royal Bank of Canada",
   "title": "2027 Summer - Client Advisor Student Intern",
-  "location": "GATINEAU, Quebec, Canada",
-  "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/GATINEAU-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195003-1",
-  "posted": "2026-12-14",
-  "source": "Career sites",
-  "origin": "Royal Bank of Canada",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Royal Bank of Canada",
-  "title": "2027 Summer - Client Advisor Student Intern",
   "location": "SAINT-JEAN-SUR-RICHELIEU, Quebec, Canada",
   "term_raw": "",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/SAINT-JEAN-SUR-RICHELIEU-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000194986-1",
@@ -5135,7 +4757,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, SQL, data engineering, software practice, scripting/automation, data science, BI tools, tech competencies",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5735,20 +5357,6 @@
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "Reopened Dec 15 (first posted Nov 25)",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Royal Bank of Canada",
-  "title": "Client Advisor Intern",
-  "location": "RIMOUSKI, Quebec, Canada",
-  "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/RIMOUSKI-Quebec-Canada/Client-Advisor-Intern_R-0000194020-1",
-  "posted": "2026-12-11",
-  "source": "Career sites",
-  "origin": "Royal Bank of Canada",
-  "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
@@ -6843,7 +6451,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, SQL, JavaScript, ML/AI, software practice",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Sapitbusinesssysteme",
@@ -6857,7 +6465,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree, BI tools",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6871,7 +6479,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6885,7 +6493,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, data science, BI tools",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6899,7 +6507,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6913,7 +6521,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6927,7 +6535,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6941,7 +6549,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6955,7 +6563,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Saputo",
@@ -6969,7 +6577,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Sbdinc",
@@ -8117,7 +7725,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Linux/OS, networking",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Workday",
