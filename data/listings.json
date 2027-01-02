@@ -39,7 +39,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, tech competencies",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Altera",
@@ -207,7 +207,7 @@
   "reopened": "",
   "tech": "chip",
   "tech_reason": "chip design: analog/mixed-signal, chip verification",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Aptiv",
@@ -1341,7 +1341,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, JavaScript, ML frameworks, ML/AI, data engineering, scripting/automation",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Brave",
@@ -1481,7 +1481,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, Linux/OS, software practice, quant/stats, tech competencies",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Capital One",
@@ -1509,7 +1509,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, ML/AI, data engineering, cloud/DevOps, Linux/OS, software practice, quant/stats, data science, tech competencies",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Capital One",
@@ -1537,7 +1537,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, quant/stats",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Capital One",
@@ -1699,7 +1699,7 @@
   "location": "Toronto, ON, CA",
   "term_raw": "May 2027, 16 months",
   "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Commodity-Management-Associate-ON/1454884433/",
-  "posted": "2026-12-04",
+  "posted": "2027-01-02",
   "source": "Career sites",
   "origin": "Celestica",
   "reopened": "",
@@ -1999,7 +1999,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, SQL, data engineering, cloud/DevOps, quant/stats",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Ciena",
@@ -2265,7 +2265,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, other languages, scripting/automation",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Hitachi",
@@ -2307,20 +2307,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, C/C++, other languages, cloud/DevOps, software practice, scripting/automation, embedded/firmware, tech competencies",
-  "last_seen": ""
- },
- {
-  "company": "Hitachi",
-  "title": "Improvement Project Implementation Intern",
-  "location": "Stoney Creek, Ontario, Canada",
-  "term_raw": "January 2027, 6 months",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stoney-Creek-Ontario-Canada/Improvement-Project-Implementation-Intern_R0146693",
-  "posted": "2026-10-06",
-  "source": "Career sites",
-  "origin": "Hitachi",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
   "last_seen": ""
  },
  {
@@ -3539,7 +3525,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Manulife Financial",
@@ -3581,7 +3567,7 @@
   "reopened": "",
   "tech": "chip",
   "tech_reason": "chip design: RTL, Verilog/VHDL, ASIC, physical design",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Marvell",
@@ -3595,7 +3581,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "Python, data engineering",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Marvell",
@@ -3609,7 +3595,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "Python, C/C++, other languages, software practice, quant/stats",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Microsoft",
@@ -5079,7 +5065,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, SQL, data engineering, software practice, scripting/automation, data science, BI tools, tech competencies",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Royal Bank of Canada",
@@ -5475,20 +5461,6 @@
  },
  {
   "company": "Royal Bank of Canada",
-  "title": "Administrative Assistant-Tax Season Student",
-  "location": "KELOWNA, British Columbia, Canada",
-  "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/KELOWNA-British-Columbia-Canada/Administrative-Assistant-Tax-Season-Student_R-0000194173-1",
-  "posted": "2026-12-07",
-  "source": "Career sites",
-  "origin": "Royal Bank of Canada",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Royal Bank of Canada",
   "title": "Branch Manager Intern",
   "location": "KINGSTON, Ontario, Canada",
   "term_raw": "4 months",
@@ -5578,34 +5550,6 @@
   "term_raw": "",
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/WINDSOR-Ontario-Canada/Client-Advisor-Intern_R-0000195755",
   "posted": "2026-12-21",
-  "source": "Career sites",
-  "origin": "Royal Bank of Canada",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Royal Bank of Canada",
-  "title": "Client Advisor Intern",
-  "location": "EDMONTON, Alberta, Canada",
-  "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/EDMONTON-Alberta-Canada/Client-Advisor-Intern_R-0000195351",
-  "posted": "2026-12-18",
-  "source": "Career sites",
-  "origin": "Royal Bank of Canada",
-  "reopened": "",
-  "tech": "no",
-  "tech_reason": "no programming skills or CS degree named",
-  "last_seen": ""
- },
- {
-  "company": "Royal Bank of Canada",
-  "title": "Client Advisor Intern",
-  "location": "BURLINGTON, Ontario, Canada",
-  "term_raw": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/BURLINGTON-Ontario-Canada/Client-Advisor-Intern_R-0000195615",
-  "posted": "2026-12-18",
   "source": "Career sites",
   "origin": "Royal Bank of Canada",
   "reopened": "",
@@ -6731,7 +6675,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Java, SQL, JavaScript, ML/AI, software practice",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Sapitbusinesssysteme",
@@ -6745,7 +6689,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree, BI tools",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6759,7 +6703,7 @@
   "reopened": "",
   "tech": "unsure",
   "tech_reason": "CS degree",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6773,7 +6717,7 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, data science, BI tools",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6787,7 +6731,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6801,7 +6745,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6815,7 +6759,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6829,7 +6773,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6843,7 +6787,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Saputo",
@@ -6857,7 +6801,7 @@
   "reopened": "",
   "tech": "no",
   "tech_reason": "no programming skills or CS degree named",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "company": "Sbdinc",
@@ -7145,7 +7089,7 @@
   "location": "Toronto, ON, CA",
   "term_raw": "16 months",
   "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/",
-  "posted": "2026-12-04",
+  "posted": "2027-01-02",
   "source": "Career sites",
   "origin": "Scotiabank",
   "reopened": "",
@@ -7159,7 +7103,7 @@
   "location": "Toronto, ON, CA",
   "term_raw": "16 months",
   "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/",
-  "posted": "2026-12-04",
+  "posted": "2027-01-02",
   "source": "Career sites",
   "origin": "Scotiabank",
   "reopened": "",
@@ -7921,6 +7865,6 @@
   "reopened": "",
   "tech": "yes",
   "tech_reason": "CS degree, Python, Linux/OS, networking",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  }
 ]
